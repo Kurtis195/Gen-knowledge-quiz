@@ -1,0 +1,3162 @@
+{
+  "_how": "Add or edit questions here. level: G (GCSE), A (A-Level) or P (Pub quiz). Add new questions at the END of a topic's list, so saved progress keeps pointing at the right questions.",
+  "topics": [
+    {
+      "id": "sci",
+      "name": "Science",
+      "c": "turquoise",
+      "icon": "atom"
+    },
+    {
+      "id": "his",
+      "name": "History",
+      "c": "butter",
+      "icon": "scroll"
+    },
+    {
+      "id": "geo",
+      "name": "Geography",
+      "c": "bubblegum",
+      "icon": "globe"
+    },
+    {
+      "id": "lit",
+      "name": "English & literature",
+      "c": "powder",
+      "icon": "book"
+    },
+    {
+      "id": "mth",
+      "name": "Maths & money",
+      "c": "tangerine",
+      "icon": "calc"
+    },
+    {
+      "id": "bod",
+      "name": "Body & health",
+      "c": "amethyst",
+      "icon": "heart"
+    },
+    {
+      "id": "gov",
+      "name": "UK government & law",
+      "c": "turquoise",
+      "icon": "scale"
+    },
+    {
+      "id": "art",
+      "name": "Arts & sport",
+      "c": "butter",
+      "icon": "palette"
+    }
+  ],
+  "questions": {
+    "sci": [
+      {
+        "level": "G",
+        "q": "What is the chemical symbol for sodium?",
+        "a": "Na",
+        "wrong": [
+          "So",
+          "Sd",
+          "S"
+        ],
+        "why": "It comes from sodium's Latin name, natrium."
+      },
+      {
+        "level": "G",
+        "q": "Which gas makes up most of Earth's atmosphere?",
+        "a": "Nitrogen",
+        "wrong": [
+          "Oxygen",
+          "Carbon dioxide",
+          "Argon"
+        ],
+        "why": "Air is about 78% nitrogen and 21% oxygen; CO₂ is only around 0.04%."
+      },
+      {
+        "level": "P",
+        "q": "Which planet is closest to the Sun?",
+        "a": "Mercury",
+        "wrong": [
+          "Venus",
+          "Mars",
+          "Earth"
+        ],
+        "why": "Mercury is closest, but Venus is hotter because its thick CO₂ atmosphere traps heat."
+      },
+      {
+        "level": "G",
+        "q": "What is the pH of pure water at 25°C?",
+        "a": "7",
+        "wrong": [
+          "0",
+          "5",
+          "14"
+        ],
+        "why": "7 is neutral on the 0–14 scale; below is acidic, above is alkaline."
+      },
+      {
+        "level": "G",
+        "q": "In which part of a cell does aerobic respiration mainly happen?",
+        "a": "Mitochondria",
+        "wrong": [
+          "Nucleus",
+          "Ribosomes",
+          "Chloroplasts"
+        ],
+        "why": "Mitochondria release energy from glucose using oxygen, hence \"the powerhouse of the cell\"."
+      },
+      {
+        "level": "A",
+        "q": "Roughly how fast does light travel in a vacuum?",
+        "a": "300,000 km per second",
+        "wrong": [
+          "30,000 km per second",
+          "3,000 km per second",
+          "3 million km per second"
+        ],
+        "why": "That's 3 × 10⁸ m/s, so sunlight takes about 8 minutes to reach us."
+      },
+      {
+        "level": "G",
+        "q": "Which gas do plants take in for photosynthesis?",
+        "a": "Carbon dioxide",
+        "wrong": [
+          "Oxygen",
+          "Nitrogen",
+          "Hydrogen"
+        ],
+        "why": "Carbon dioxide + water → glucose + oxygen, powered by light absorbed by chlorophyll."
+      },
+      {
+        "level": "P",
+        "q": "What is the hardest natural substance?",
+        "a": "Diamond",
+        "wrong": [
+          "Quartz",
+          "Titanium",
+          "Granite"
+        ],
+        "why": "Diamond tops the Mohs scale at 10 thanks to its rigid lattice of carbon atoms."
+      },
+      {
+        "level": "G",
+        "q": "What is the unit of electrical resistance?",
+        "a": "Ohm",
+        "wrong": [
+          "Volt",
+          "Amp",
+          "Watt"
+        ],
+        "why": "Resistance links the other two: voltage = current × resistance (V = IR)."
+      },
+      {
+        "level": "A",
+        "q": "What does an element's atomic number tell you?",
+        "a": "The number of protons",
+        "wrong": [
+          "The number of neutrons",
+          "The number of electron shells",
+          "Protons plus neutrons"
+        ],
+        "why": "Protons define the element; protons plus neutrons is the mass number."
+      },
+      {
+        "level": "P",
+        "q": "Which planet has the most known moons?",
+        "a": "Saturn",
+        "wrong": [
+          "Jupiter",
+          "Uranus",
+          "Neptune"
+        ],
+        "why": "Saturn pulled clear in 2025 when astronomers confirmed 128 new moons, taking it past 270."
+      },
+      {
+        "level": "G",
+        "q": "At what temperature does water boil at sea level, in Fahrenheit?",
+        "a": "212°F",
+        "wrong": [
+          "100°F",
+          "180°F",
+          "32°F"
+        ],
+        "why": "212°F equals 100°C; water freezes at 32°F (0°C)."
+      },
+      {
+        "level": "G",
+        "q": "What does DNA stand for?",
+        "a": "Deoxyribonucleic acid",
+        "wrong": [
+          "Dinitrogen acid",
+          "Deoxyribose nuclear acid",
+          "Dual nucleic acid"
+        ],
+        "why": "DNA is a double helix whose base sequence (A, T, C, G) carries genetic code."
+      },
+      {
+        "level": "A",
+        "q": "Which is the most electronegative element?",
+        "a": "Fluorine",
+        "wrong": [
+          "Oxygen",
+          "Chlorine",
+          "Nitrogen"
+        ],
+        "why": "Fluorine pulls bonding electrons hardest, scoring 4.0 on the Pauling scale."
+      },
+      {
+        "level": "G",
+        "q": "What kind of energy does a stretched spring store?",
+        "a": "Elastic potential energy",
+        "wrong": [
+          "Kinetic energy",
+          "Thermal energy",
+          "Chemical energy"
+        ],
+        "why": "Stretching or squashing stores energy that's released when the object springs back."
+      },
+      {
+        "level": "P",
+        "q": "Who published the theory of evolution by natural selection in 1859?",
+        "a": "Charles Darwin",
+        "wrong": [
+          "Gregor Mendel",
+          "Isaac Newton",
+          "Alfred Nobel"
+        ],
+        "why": "On the Origin of Species; Alfred Russel Wallace reached the same idea independently."
+      },
+      {
+        "level": "G",
+        "q": "Newton's second law says force equals what?",
+        "a": "Mass × acceleration",
+        "wrong": [
+          "Mass ÷ acceleration",
+          "Mass × velocity",
+          "Half mass × velocity squared"
+        ],
+        "why": "F = ma: the same push accelerates a light object more than a heavy one."
+      },
+      {
+        "level": "A",
+        "q": "What is the half-life of a radioactive isotope?",
+        "a": "The time for half its nuclei to decay",
+        "wrong": [
+          "The time for all its nuclei to decay",
+          "Half the energy it gives out",
+          "Half its atomic mass"
+        ],
+        "why": "After two half-lives a quarter remains, after three an eighth, and so on."
+      },
+      {
+        "level": "G",
+        "q": "Which gas turns limewater milky?",
+        "a": "Carbon dioxide",
+        "wrong": [
+          "Oxygen",
+          "Hydrogen",
+          "Chlorine"
+        ],
+        "why": "CO₂ reacts with calcium hydroxide to form insoluble calcium carbonate."
+      },
+      {
+        "level": "G",
+        "q": "What is the test for hydrogen gas?",
+        "a": "A lit splint gives a squeaky pop",
+        "wrong": [
+          "A glowing splint relights",
+          "Damp litmus paper is bleached",
+          "Limewater turns milky"
+        ],
+        "why": "Hydrogen burns with a pop; a relit glowing splint means oxygen, bleached litmus means chlorine."
+      },
+      {
+        "level": "P",
+        "q": "What is the closest star to Earth?",
+        "a": "The Sun",
+        "wrong": [
+          "Proxima Centauri",
+          "Sirius",
+          "Polaris"
+        ],
+        "why": "Easy to overthink: the Sun is a star. Proxima Centauri is next, about 4.2 light years away."
+      },
+      {
+        "level": "A",
+        "q": "Which subatomic particle has no charge?",
+        "a": "Neutron",
+        "wrong": [
+          "Proton",
+          "Electron",
+          "Positron"
+        ],
+        "why": "Protons are positive, electrons negative, and neutrons neutral."
+      },
+      {
+        "level": "G",
+        "q": "What is absolute zero in Celsius?",
+        "a": "−273°C",
+        "wrong": [
+          "−100°C",
+          "−459°C",
+          "0°C"
+        ],
+        "why": "Precisely −273.15°C, or 0 kelvin; −459°F is the Fahrenheit equivalent."
+      },
+      {
+        "level": "P",
+        "q": "What is the chemical formula for table salt?",
+        "a": "NaCl",
+        "wrong": [
+          "KCl",
+          "NaHCO₃",
+          "CaCO₃"
+        ],
+        "why": "Sodium chloride; NaHCO₃ is bicarbonate of soda and CaCO₃ is chalk or limestone."
+      },
+      {
+        "level": "A",
+        "q": "What is Avogadro's constant, approximately?",
+        "a": "6.02 × 10²³ per mole",
+        "wrong": [
+          "3.00 × 10⁸ per mole",
+          "9.81 per mole",
+          "1.6 × 10⁻¹⁹ per mole"
+        ],
+        "why": "It's the number of particles in one mole of any substance."
+      },
+      {
+        "level": "G",
+        "q": "Which part of a plant cell contains chlorophyll?",
+        "a": "Chloroplasts",
+        "wrong": [
+          "Vacuole",
+          "Cell wall",
+          "Nucleus"
+        ],
+        "why": "Chlorophyll absorbs light, mainly red and blue, which is why leaves look green."
+      },
+      {
+        "level": "P",
+        "q": "Which colour of visible light has the longest wavelength?",
+        "a": "Red",
+        "wrong": [
+          "Violet",
+          "Green",
+          "Blue"
+        ],
+        "why": "Remember ROYGBIV: red has the longest wavelength and violet the shortest."
+      },
+      {
+        "level": "A",
+        "q": "What type of molecule are almost all enzymes?",
+        "a": "Proteins",
+        "wrong": [
+          "Lipids",
+          "Carbohydrates",
+          "Fatty acids"
+        ],
+        "why": "Enzymes are protein catalysts whose active site fits a specific substrate; heat can denature them."
+      },
+      {
+        "level": "G",
+        "q": "What is the acceleration due to gravity at Earth's surface?",
+        "a": "About 9.8 m/s²",
+        "wrong": [
+          "About 1.6 m/s²",
+          "About 3.7 m/s²",
+          "About 25 m/s²"
+        ],
+        "why": "1.6 m/s² is the Moon and 3.7 m/s² is Mars."
+      },
+      {
+        "level": "P",
+        "q": "Which element do all organic compounds contain?",
+        "a": "Carbon",
+        "wrong": [
+          "Oxygen",
+          "Nitrogen",
+          "Sulphur"
+        ],
+        "why": "Organic chemistry is the chemistry of carbon compounds, from methane to DNA."
+      }
+    ],
+    "his": [
+      {
+        "level": "P",
+        "q": "In which year was the Battle of Hastings?",
+        "a": "1066",
+        "wrong": [
+          "1215",
+          "1415",
+          "1086"
+        ],
+        "why": "William of Normandy defeated King Harold II; 1086 is the year of the Domesday Book."
+      },
+      {
+        "level": "P",
+        "q": "In which year was Magna Carta sealed?",
+        "a": "1215",
+        "wrong": [
+          "1066",
+          "1314",
+          "1588"
+        ],
+        "why": "King John agreed it at Runnymede; it established that the king was not above the law."
+      },
+      {
+        "level": "G",
+        "q": "Which years did the First World War run?",
+        "a": "1914–1918",
+        "wrong": [
+          "1912–1916",
+          "1914–1919",
+          "1915–1918"
+        ],
+        "why": "The Armistice took effect at 11am on 11 November 1918, hence Remembrance at that time."
+      },
+      {
+        "level": "G",
+        "q": "Whose assassination triggered the First World War?",
+        "a": "Archduke Franz Ferdinand",
+        "wrong": [
+          "Tsar Nicholas II",
+          "Kaiser Wilhelm II",
+          "Otto von Bismarck"
+        ],
+        "why": "He was shot in Sarajevo on 28 June 1914, setting the alliance system in motion."
+      },
+      {
+        "level": "P",
+        "q": "Who was the first female Prime Minister of the UK?",
+        "a": "Margaret Thatcher",
+        "wrong": [
+          "Theresa May",
+          "Barbara Castle",
+          "Liz Truss"
+        ],
+        "why": "Thatcher served from 1979 to 1990; May was second and Truss third."
+      },
+      {
+        "level": "G",
+        "q": "In which year was the Spanish Armada defeated?",
+        "a": "1588",
+        "wrong": [
+          "1066",
+          "1605",
+          "1666"
+        ],
+        "why": "Elizabeth I's navy and the weather wrecked Philip II's invasion fleet."
+      },
+      {
+        "level": "P",
+        "q": "In which year was the Great Fire of London?",
+        "a": "1666",
+        "wrong": [
+          "1605",
+          "1660",
+          "1688"
+        ],
+        "why": "It started in a bakery on Pudding Lane and destroyed old St Paul's Cathedral."
+      },
+      {
+        "level": "G",
+        "q": "In which year was the Gunpowder Plot?",
+        "a": "1605",
+        "wrong": [
+          "1588",
+          "1666",
+          "1649"
+        ],
+        "why": "Catholic plotters, including Guy Fawkes, planned to blow up James I; hence Bonfire Night."
+      },
+      {
+        "level": "A",
+        "q": "Which treaty formally ended the First World War with Germany?",
+        "a": "Treaty of Versailles",
+        "wrong": [
+          "Treaty of Paris",
+          "Treaty of Utrecht",
+          "Treaty of Rome"
+        ],
+        "why": "Signed in 1919, its \"war guilt\" clause and reparations fed German resentment."
+      },
+      {
+        "level": "G",
+        "q": "Which king broke the English Church away from Rome?",
+        "a": "Henry VIII",
+        "wrong": [
+          "Henry VII",
+          "Edward VI",
+          "Elizabeth I"
+        ],
+        "why": "The 1534 Act of Supremacy made him head of the Church of England after the Pope refused his annulment."
+      },
+      {
+        "level": "P",
+        "q": "In which year did the Berlin Wall fall?",
+        "a": "1989",
+        "wrong": [
+          "1961",
+          "1991",
+          "1985"
+        ],
+        "why": "It went up in 1961; Germany reunified in 1990 and the USSR collapsed in 1991."
+      },
+      {
+        "level": "P",
+        "q": "In which year did humans first land on the Moon?",
+        "a": "1969",
+        "wrong": [
+          "1965",
+          "1972",
+          "1961"
+        ],
+        "why": "Apollo 11: Neil Armstrong and Buzz Aldrin landed on 20 July 1969."
+      },
+      {
+        "level": "G",
+        "q": "When did some women first get the vote in UK general elections?",
+        "a": "1918",
+        "wrong": [
+          "1928",
+          "1906",
+          "1945"
+        ],
+        "why": "Women over 30 (with property conditions) got it in 1918; equal voting at 21 came in 1928."
+      },
+      {
+        "level": "G",
+        "q": "On what date was D-Day?",
+        "a": "6 June 1944",
+        "wrong": [
+          "1 September 1939",
+          "8 May 1945",
+          "6 June 1945"
+        ],
+        "why": "The Allied landings in Normandy; 1 September 1939 is Germany's invasion of Poland, 8 May 1945 is VE Day."
+      },
+      {
+        "level": "A",
+        "q": "Who led the Bolsheviks in the October Revolution of 1917?",
+        "a": "Lenin",
+        "wrong": [
+          "Stalin",
+          "Trotsky",
+          "Kerensky"
+        ],
+        "why": "Lenin led; Trotsky organised the Red Guards; Kerensky led the Provisional Government they overthrew."
+      },
+      {
+        "level": "P",
+        "q": "Which famous liner sank in April 1912?",
+        "a": "Titanic",
+        "wrong": [
+          "Lusitania",
+          "Mary Rose",
+          "Bismarck"
+        ],
+        "why": "Titanic hit an iceberg on her maiden voyage; the Lusitania was torpedoed in 1915."
+      },
+      {
+        "level": "G",
+        "q": "When did the Black Death reach England?",
+        "a": "1348",
+        "wrong": [
+          "1066",
+          "1485",
+          "1666"
+        ],
+        "why": "It killed roughly a third to half of the population, which later pushed up wages for survivors."
+      },
+      {
+        "level": "P",
+        "q": "Who was the first Roman emperor?",
+        "a": "Augustus",
+        "wrong": [
+          "Julius Caesar",
+          "Nero",
+          "Caligula"
+        ],
+        "why": "Julius Caesar was dictator but never emperor; his adopted heir Octavian became Augustus in 27 BC."
+      },
+      {
+        "level": "G",
+        "q": "The Battle of Bosworth in 1485 ended which conflict?",
+        "a": "The Wars of the Roses",
+        "wrong": [
+          "The Hundred Years' War",
+          "The English Civil War",
+          "The Crusades"
+        ],
+        "why": "Henry Tudor beat Richard III and became Henry VII, founding the Tudor dynasty."
+      },
+      {
+        "level": "A",
+        "q": "In which year was the NHS founded?",
+        "a": "1948",
+        "wrong": [
+          "1945",
+          "1951",
+          "1939"
+        ],
+        "why": "Health Secretary Aneurin Bevan launched it on 5 July 1948, free at the point of use."
+      },
+      {
+        "level": "G",
+        "q": "Which king was executed after the English Civil War?",
+        "a": "Charles I",
+        "wrong": [
+          "Charles II",
+          "James I",
+          "James II"
+        ],
+        "why": "Charles I was beheaded in 1649; the monarchy was restored under Charles II in 1660."
+      },
+      {
+        "level": "P",
+        "q": "Who was Henry VIII's sixth and final wife?",
+        "a": "Catherine Parr",
+        "wrong": [
+          "Anne of Cleves",
+          "Jane Seymour",
+          "Catherine Howard"
+        ],
+        "why": "The rhyme: divorced, beheaded, died, divorced, beheaded, survived. Parr outlived him."
+      },
+      {
+        "level": "A",
+        "q": "In which year was the Cuban Missile Crisis?",
+        "a": "1962",
+        "wrong": [
+          "1959",
+          "1968",
+          "1956"
+        ],
+        "why": "For 13 days in October 1962 the US and USSR came close to nuclear war over missiles in Cuba."
+      },
+      {
+        "level": "P",
+        "q": "Who co-wrote The Communist Manifesto with Friedrich Engels?",
+        "a": "Karl Marx",
+        "wrong": [
+          "Lenin",
+          "Trotsky",
+          "Hegel"
+        ],
+        "why": "Published in 1848; Marx later wrote Das Kapital and is buried in Highgate Cemetery, London."
+      },
+      {
+        "level": "G",
+        "q": "Where did the Industrial Revolution begin?",
+        "a": "Britain",
+        "wrong": [
+          "France",
+          "Germany",
+          "USA"
+        ],
+        "why": "From the mid-1700s: coal, iron, steam power and textile mills, led by places like Manchester."
+      },
+      {
+        "level": "A",
+        "q": "What did the 1832 Great Reform Act do?",
+        "a": "Widened the vote and abolished many rotten boroughs",
+        "wrong": [
+          "Gave women the vote",
+          "Introduced the secret ballot",
+          "Abolished the House of Lords"
+        ],
+        "why": "It gave seats to industrial towns; the secret ballot didn't arrive until 1872."
+      },
+      {
+        "level": "P",
+        "q": "Who is the longest-reigning British monarch?",
+        "a": "Elizabeth II",
+        "wrong": [
+          "Victoria",
+          "George III",
+          "Henry III"
+        ],
+        "why": "Elizabeth II reigned 70 years (1952–2022), beating Victoria's 63."
+      },
+      {
+        "level": "G",
+        "q": "In which year did Hitler become German Chancellor?",
+        "a": "1933",
+        "wrong": [
+          "1929",
+          "1936",
+          "1939"
+        ],
+        "why": "Appointed in January 1933; within months the Enabling Act let him rule by decree."
+      },
+      {
+        "level": "P",
+        "q": "What did Rosa Parks refuse to give up in 1955?",
+        "a": "Her seat on a bus",
+        "wrong": [
+          "Her job",
+          "Her vote",
+          "Her house"
+        ],
+        "why": "Her arrest in Montgomery, Alabama, sparked a year-long bus boycott led by Martin Luther King Jr."
+      },
+      {
+        "level": "A",
+        "q": "Who is regarded as Britain's first Prime Minister?",
+        "a": "Robert Walpole",
+        "wrong": [
+          "William Pitt the Younger",
+          "The Duke of Wellington",
+          "Benjamin Disraeli"
+        ],
+        "why": "Walpole led the government from 1721 to 1742, the longest of any PM."
+      },
+      {
+        "level": "P",
+        "q": "What was the Battle of Hastings?",
+        "a": "William of Normandy defeating King Harold",
+        "wrong": [
+          "A Viking raid that burned the town of Hastings",
+          "The battle that ended the Wars of the Roses",
+          "England's final victory in the Hundred Years' War"
+        ],
+        "why": "Fought in 1066; William then built castles across England and ordered the Domesday Book to control his new kingdom."
+      },
+      {
+        "level": "G",
+        "q": "What was Magna Carta?",
+        "a": "A charter limiting King John's power",
+        "wrong": [
+          "The first written law code of Anglo-Saxon England",
+          "A peace treaty ending war with France",
+          "The first Act passed by Parliament"
+        ],
+        "why": "Rebel barons made John seal it in 1215; its promise of no imprisonment without lawful judgement still underpins British law."
+      },
+      {
+        "level": "G",
+        "q": "What was the Gunpowder Plot?",
+        "a": "A Catholic plot to blow up Parliament and the king",
+        "wrong": [
+          "A Puritan rebellion against Charles I's taxes",
+          "A Spanish plan to land troops in southern England",
+          "A fire that destroyed the old Palace of Westminster"
+        ],
+        "why": "In 1605 Guy Fawkes was caught guarding barrels of gunpowder under the House of Lords; Bonfire Night celebrates its failure."
+      },
+      {
+        "level": "G",
+        "q": "What was the Spanish Armada?",
+        "a": "A Spanish invasion fleet that England saw off",
+        "wrong": [
+          "A Spanish army that conquered Portugal and Naples",
+          "A trade alliance between Spain and Elizabeth I",
+          "A Spanish fleet that destroyed the English navy"
+        ],
+        "why": "Philip II sent it in 1588 to overthrow Protestant Elizabeth I; English fireships and storms scattered it."
+      },
+      {
+        "level": "P",
+        "q": "What was the Black Death?",
+        "a": "A plague that killed a huge share of Europe",
+        "wrong": [
+          "A famine caused by years of failed harvests",
+          "A smallpox outbreak that swept Tudor London",
+          "A cholera epidemic in crowded Victorian cities"
+        ],
+        "why": "It reached England in 1348; the labour shortage afterwards let survivors demand higher wages and weakened serfdom."
+      },
+      {
+        "level": "G",
+        "q": "What was the Great Fire of London?",
+        "a": "A fire that gutted the City of London in 1666",
+        "wrong": [
+          "The fire that destroyed the Houses of Parliament in 1834",
+          "A night of heavy bombing on London in 1940",
+          "The fire that finally ended the Great Plague"
+        ],
+        "why": "Over 13,000 houses burned; Christopher Wren rebuilt St Paul's and dozens of churches. That it ended the plague is a myth."
+      },
+      {
+        "level": "A",
+        "q": "What was the English Civil War about?",
+        "a": "A power struggle between Charles I and Parliament",
+        "wrong": [
+          "A fight over who would inherit Elizabeth I's throne",
+          "Scotland's war to break away from England",
+          "A Catholic–Protestant war over James II's crown"
+        ],
+        "why": "From 1642 to 1651; Parliament won, Charles I was executed and the monarchy was abolished until 1660."
+      },
+      {
+        "level": "G",
+        "q": "Who was Oliver Cromwell?",
+        "a": "Parliament's general, later Lord Protector",
+        "wrong": [
+          "Henry VIII's chief minister, executed in 1540",
+          "The Royalist general who restored Charles II",
+          "Britain's first Prime Minister"
+        ],
+        "why": "He ruled from 1653 to 1658. Thomas Cromwell, Henry VIII's minister, was a different man a century earlier."
+      },
+      {
+        "level": "P",
+        "q": "What was D-Day?",
+        "a": "The Allied landings in Normandy",
+        "wrong": [
+          "Germany's surrender at the end of the war",
+          "The evacuation of British troops from Dunkirk",
+          "The first night of the Blitz on London"
+        ],
+        "why": "On 6 June 1944 over 150,000 troops landed on five beaches; Dunkirk was the retreat four years earlier."
+      },
+      {
+        "level": "G",
+        "q": "What was the Battle of Britain?",
+        "a": "An air battle where the RAF fought off the Luftwaffe",
+        "wrong": [
+          "A land battle fought across southern England",
+          "The Allied bombing campaign against German cities",
+          "A naval battle for control of the Channel"
+        ],
+        "why": "RAF pilots, helped by radar, beat the Luftwaffe; Churchill called them \"the Few\" and Hitler shelved his invasion."
+      },
+      {
+        "level": "G",
+        "q": "What was the Blitz?",
+        "a": "German bombing of British cities in 1940–41",
+        "wrong": [
+          "Germany's lightning-fast invasion of Poland",
+          "The RAF's bombing raids on Berlin",
+          "Germany's V-2 rocket attacks on London in 1944"
+        ],
+        "why": "The name comes from Blitzkrieg (\"lightning war\"); London was bombed on 57 nights in a row."
+      },
+      {
+        "level": "P",
+        "q": "What was the Berlin Wall?",
+        "a": "A barrier between Communist East and West Berlin",
+        "wrong": [
+          "A Nazi defensive line along the Rhine",
+          "A wall the Allies built around Germany's capital",
+          "The medieval wall around Berlin's old town"
+        ],
+        "why": "East Germany built it in 1961 to stop people escaping west; its fall in 1989 symbolised the end of the Cold War."
+      },
+      {
+        "level": "A",
+        "q": "What was the Cold War?",
+        "a": "A US–Soviet rivalry that never became all-out war",
+        "wrong": [
+          "A war fought by the Allies in Arctic conditions",
+          "Germany's invasion of the Soviet Union in 1941",
+          "A long trade war between Britain and France"
+        ],
+        "why": "Roughly 1947–1991: a nuclear arms race, the space race and proxy wars such as Korea and Vietnam."
+      },
+      {
+        "level": "G",
+        "q": "What was the Cuban Missile Crisis?",
+        "a": "A stand-off over Soviet nuclear missiles in Cuba",
+        "wrong": [
+          "A US-backed invasion that overthrew Fidel Castro",
+          "Cuba's war of independence from Spain",
+          "A naval war between Cuba and the USA"
+        ],
+        "why": "In October 1962 Kennedy blockaded Cuba and Khrushchev withdrew the missiles, in exchange for US concessions."
+      },
+      {
+        "level": "G",
+        "q": "What was the suffragette movement?",
+        "a": "A campaign, often militant, for women's votes",
+        "wrong": [
+          "An early trade union for women factory workers",
+          "A campaign to abolish the slave trade",
+          "A temperance movement against alcohol"
+        ],
+        "why": "Suffragettes used direct action; suffragists, led by Millicent Fawcett, campaigned peacefully for the same goal."
+      },
+      {
+        "level": "G",
+        "q": "Who was Emmeline Pankhurst?",
+        "a": "Leader of the militant suffragettes",
+        "wrong": [
+          "The first woman MP to take her seat",
+          "A pioneering Victorian nurse",
+          "Britain's first female doctor"
+        ],
+        "why": "She founded the Women's Social and Political Union in 1903, with the motto \"Deeds, not words\"."
+      },
+      {
+        "level": "P",
+        "q": "Who was Florence Nightingale?",
+        "a": "A nurse who reformed care in the Crimean War",
+        "wrong": [
+          "A leader of the suffragettes' hunger strikes",
+          "The first woman to fly solo across the Atlantic",
+          "A Tudor noblewoman who spied for Elizabeth I"
+        ],
+        "why": "\"The Lady with the Lamp\" cut deaths through better hygiene and used statistics to persuade the government."
+      },
+      {
+        "level": "A",
+        "q": "What was the Peterloo Massacre?",
+        "a": "Cavalry charging a Manchester reform rally",
+        "wrong": [
+          "A battle against Napoleon soon after Waterloo",
+          "A London riot over the price of bread",
+          "Soldiers firing on striking miners in Wales"
+        ],
+        "why": "At St Peter's Field in 1819 around 18 people died; the name mocked Waterloo, and it fuelled the push for reform."
+      },
+      {
+        "level": "A",
+        "q": "What was the Glorious Revolution?",
+        "a": "Parliament replacing James II with William and Mary",
+        "wrong": [
+          "The restoration of Charles II after Cromwell died",
+          "A peasant uprising against a new poll tax",
+          "The union of the English and Scottish parliaments"
+        ],
+        "why": "In 1688 the Catholic James II fled; the 1689 Bill of Rights then limited the monarch's power."
+      },
+      {
+        "level": "G",
+        "q": "What were the Wars of the Roses?",
+        "a": "Civil wars between the houses of Lancaster and York",
+        "wrong": [
+          "Wars between England and France over land in Gascony",
+          "Religious wars fought under the Tudors",
+          "Border wars between England and Scotland"
+        ],
+        "why": "From 1455 to 1487; Henry Tudor joined Lancaster's red rose and York's white rose in the Tudor rose."
+      },
+      {
+        "level": "G",
+        "q": "What was the Reformation?",
+        "a": "The split that created the Protestant churches",
+        "wrong": [
+          "The rebuilding of London's churches after 1666",
+          "A Victorian programme of social reform",
+          "The reform of Parliament's seats in 1832"
+        ],
+        "why": "Martin Luther started it in 1517; Henry VIII's break with Rome brought it to England."
+      },
+      {
+        "level": "A",
+        "q": "What was the Industrial Revolution?",
+        "a": "The shift to machines, factories and steam power",
+        "wrong": [
+          "A workers' uprising that seized the factories",
+          "The farming changes that ended the feudal system",
+          "Britain's takeover of trade in India"
+        ],
+        "why": "Starting around 1760, it drove mass migration into fast-growing cities like Manchester and Birmingham."
+      },
+      {
+        "level": "G",
+        "q": "What was the Jarrow March?",
+        "a": "Jobless shipyard workers marching to London",
+        "wrong": [
+          "A Chartist march demanding the vote for all men",
+          "A miners' strike against pit closures in the 1980s",
+          "A troop march in the First World War"
+        ],
+        "why": "In 1936 about 200 men walked nearly 300 miles after Jarrow's shipyard closed in the Depression."
+      },
+      {
+        "level": "A",
+        "q": "Who were the Chartists?",
+        "a": "A working-class movement for votes for all men",
+        "wrong": [
+          "Merchants who ran royal chartered trading companies",
+          "Supporters of Charles I in the Civil War",
+          "The barons who drew up Magna Carta"
+        ],
+        "why": "Their 1838 People's Charter called for votes for all men and a secret ballot; most of it later became law."
+      },
+      {
+        "level": "G",
+        "q": "What was the Holocaust?",
+        "a": "The Nazi genocide of around six million Jews",
+        "wrong": [
+          "The atomic bombing of Hiroshima and Nagasaki",
+          "The Soviet-made famine in Ukraine in the 1930s",
+          "The expulsion of Germans from Eastern Europe"
+        ],
+        "why": "Roma, disabled people and others were also murdered; Auschwitz-Birkenau was the largest death camp."
+      },
+      {
+        "level": "P",
+        "q": "What happened at Hiroshima in August 1945?",
+        "a": "The first atomic bomb used in war was dropped",
+        "wrong": [
+          "Japan launched a surprise attack on the US fleet",
+          "Japan signed its formal surrender to the Allies",
+          "An earthquake and fire destroyed the city"
+        ],
+        "why": "On 6 August; Nagasaki followed on 9 August and Japan surrendered days later. Pearl Harbor was Japan's 1941 attack."
+      },
+      {
+        "level": "G",
+        "q": "What was the Russian Revolution of 1917?",
+        "a": "The overthrow of the Tsar, leading to Communist rule",
+        "wrong": [
+          "Napoleon's invasion of Russia",
+          "The collapse of the Soviet Union",
+          "The change that made Russia a constitutional monarchy"
+        ],
+        "why": "The February revolution toppled Nicholas II; in October, Lenin's Bolsheviks seized power."
+      },
+      {
+        "level": "P",
+        "q": "Who was Winston Churchill?",
+        "a": "Britain's PM for most of the Second World War",
+        "wrong": [
+          "Britain's PM when the First World War began",
+          "The general who commanded the D-Day landings",
+          "The king throughout the Second World War"
+        ],
+        "why": "PM in 1940–45 and 1951–55; he also won the Nobel Prize in Literature in 1953."
+      },
+      {
+        "level": "G",
+        "q": "Who was Nelson Mandela?",
+        "a": "South Africa's first Black president",
+        "wrong": [
+          "The founder and first leader of modern Kenya",
+          "A leader of the US civil rights movement",
+          "The leader of India's independence movement"
+        ],
+        "why": "He was jailed for 27 years, freed in 1990 and elected president in 1994."
+      },
+      {
+        "level": "P",
+        "q": "Who was Martin Luther King Jr?",
+        "a": "A leader of the US civil rights movement",
+        "wrong": [
+          "The 16th US President",
+          "The founder of the Protestant Reformation",
+          "A US general in the Second World War"
+        ],
+        "why": "He gave the \"I Have a Dream\" speech in 1963 and was assassinated in 1968. Martin Luther started the Reformation."
+      },
+      {
+        "level": "G",
+        "q": "What was apartheid?",
+        "a": "South Africa's enforced racial segregation",
+        "wrong": [
+          "The 1947 partition of British India",
+          "A US law that restricted Black voting rights",
+          "Germany's division into East and West"
+        ],
+        "why": "It lasted from 1948 to the early 1990s; the word means \"apartness\" in Afrikaans."
+      },
+      {
+        "level": "A",
+        "q": "What was the partition of India?",
+        "a": "Splitting British India into India and Pakistan",
+        "wrong": [
+          "India winning independence from Portugal",
+          "The division of India among its princely states",
+          "The creation of Bangladesh in 1947"
+        ],
+        "why": "Up to a million people died and around 15 million were displaced. Bangladesh, then East Pakistan, became independent in 1971."
+      },
+      {
+        "level": "A",
+        "q": "What was the Suez Crisis?",
+        "a": "A failed Anglo-French invasion of Egypt",
+        "wrong": [
+          "A war over control of the Panama Canal",
+          "A British victory in North Africa in 1942",
+          "A fuel shortage that hit 1970s Britain"
+        ],
+        "why": "In 1956 US pressure forced a withdrawal and PM Anthony Eden resigned: a sign of Britain's fading world power."
+      },
+      {
+        "level": "G",
+        "q": "What was the Marshall Plan?",
+        "a": "US aid to rebuild Western Europe after 1945",
+        "wrong": [
+          "The Allied plan for the D-Day landings",
+          "The plan to split Germany into four zones",
+          "The British government's plan to create the NHS"
+        ],
+        "why": "Launched in 1948, it also aimed to keep Western Europe out of Soviet influence."
+      },
+      {
+        "level": "P",
+        "q": "What was the Domesday Book?",
+        "a": "William I's survey of land across England",
+        "wrong": [
+          "A medieval prophecy about the end of the world",
+          "The first English translation of the Bible",
+          "A record of executions at the Tower of London"
+        ],
+        "why": "Completed in 1086 so the king knew who owned what and could tax it; it's kept at the National Archives in Kew."
+      },
+      {
+        "level": "G",
+        "q": "Who was Thomas Becket?",
+        "a": "An archbishop murdered after defying Henry II",
+        "wrong": [
+          "Henry VIII's chief minister until his execution",
+          "The first Protestant Archbishop of Canterbury",
+          "A Tudor explorer who reached Newfoundland"
+        ],
+        "why": "Knights killed him in Canterbury Cathedral in 1170; he became a saint, and Canterbury a major pilgrimage site."
+      },
+      {
+        "level": "A",
+        "q": "What was the Peasants' Revolt of 1381?",
+        "a": "A rebellion against the poll tax, led by Wat Tyler",
+        "wrong": [
+          "A rising against Henry VIII's break with Rome",
+          "A Victorian protest against fencing off common land",
+          "A revolt by farmers over the Corn Laws"
+        ],
+        "why": "Rebels marched on London; Richard II met them, but Tyler was killed and the king's promises were broken."
+      },
+      {
+        "level": "G",
+        "q": "What was the Hundred Years' War?",
+        "a": "English–French wars over the French crown",
+        "wrong": [
+          "A long struggle between England and Scotland",
+          "The Crusades to win back the Holy Land",
+          "A series of religious wars fought across Germany"
+        ],
+        "why": "It lasted from 1337 to 1453 (116 years) and includes Agincourt and Joan of Arc."
+      },
+      {
+        "level": "A",
+        "q": "What did repealing the Corn Laws in 1846 do?",
+        "a": "Ended tariffs that kept grain prices high",
+        "wrong": [
+          "Banned the growing of corn in England",
+          "Gave tenant farmers the right to vote",
+          "Placed a new tax on bread imported from Ireland"
+        ],
+        "why": "PM Robert Peel pushed it through during the Irish Famine; it split the Conservatives and moved Britain towards free trade."
+      },
+      {
+        "level": "P",
+        "q": "Who was Queen Victoria?",
+        "a": "The monarch from 1837 to 1901",
+        "wrong": [
+          "The last of the Tudor monarchs",
+          "The queen who saw off the Spanish Armada",
+          "The monarch throughout the First World War"
+        ],
+        "why": "Her 63-year reign was the longest until Elizabeth II's; she was also proclaimed Empress of India in 1876."
+      },
+      {
+        "level": "G",
+        "q": "What was the Wall Street Crash?",
+        "a": "The 1929 crash behind the Great Depression",
+        "wrong": [
+          "The banking crisis that hit the world in 2008",
+          "A 1987 crash caused by computer trading",
+          "The collapse of a New York skyscraper in 1931"
+        ],
+        "why": "Mass unemployment followed worldwide, which helped extremist parties such as the Nazis gain support."
+      }
+    ],
+    "geo": [
+      {
+        "level": "P",
+        "q": "What is the capital of Australia?",
+        "a": "Canberra",
+        "wrong": [
+          "Sydney",
+          "Melbourne",
+          "Perth"
+        ],
+        "why": "Canberra was purpose-built as a compromise because Sydney and Melbourne both wanted to be capital."
+      },
+      {
+        "level": "P",
+        "q": "Which river is usually named the longest in the world?",
+        "a": "Nile",
+        "wrong": [
+          "Amazon",
+          "Yangtze",
+          "Mississippi"
+        ],
+        "why": "The Nile is about 6,650 km; some surveys argue the Amazon is longer, but the Nile is the usual quiz answer."
+      },
+      {
+        "level": "P",
+        "q": "What is the largest ocean?",
+        "a": "Pacific",
+        "wrong": [
+          "Atlantic",
+          "Indian",
+          "Arctic"
+        ],
+        "why": "The Pacific covers about a third of Earth's surface, more than all the land combined."
+      },
+      {
+        "level": "P",
+        "q": "What is the highest mountain in the UK?",
+        "a": "Ben Nevis",
+        "wrong": [
+          "Snowdon (Yr Wyddfa)",
+          "Scafell Pike",
+          "Slieve Donard"
+        ],
+        "why": "Ben Nevis is 1,345 m; Snowdon is the highest in Wales and Scafell Pike in England."
+      },
+      {
+        "level": "P",
+        "q": "What is the longest river in the UK?",
+        "a": "River Severn",
+        "wrong": [
+          "River Thames",
+          "River Trent",
+          "River Tay"
+        ],
+        "why": "The Severn is about 354 km, rising in Wales; the Thames is the longest entirely in England."
+      },
+      {
+        "level": "P",
+        "q": "What is the capital of Canada?",
+        "a": "Ottawa",
+        "wrong": [
+          "Toronto",
+          "Montreal",
+          "Vancouver"
+        ],
+        "why": "Toronto is the biggest city, but Ottawa, on the Ontario–Quebec border, is the capital."
+      },
+      {
+        "level": "G",
+        "q": "What is the line of latitude at 0° called?",
+        "a": "The Equator",
+        "wrong": [
+          "The Prime Meridian",
+          "The Tropic of Cancer",
+          "The Arctic Circle"
+        ],
+        "why": "Latitude runs north–south from the Equator; longitude runs east–west from the Prime Meridian."
+      },
+      {
+        "level": "G",
+        "q": "Through which part of London does the Prime Meridian run?",
+        "a": "Greenwich",
+        "wrong": [
+          "Westminster",
+          "Kew",
+          "Richmond"
+        ],
+        "why": "It's 0° longitude, marked at the Royal Observatory and the origin of Greenwich Mean Time."
+      },
+      {
+        "level": "P",
+        "q": "What is the largest country by area?",
+        "a": "Russia",
+        "wrong": [
+          "Canada",
+          "China",
+          "USA"
+        ],
+        "why": "Russia spans 11 time zones; Canada is second."
+      },
+      {
+        "level": "P",
+        "q": "What is the smallest country in the world?",
+        "a": "Vatican City",
+        "wrong": [
+          "Monaco",
+          "San Marino",
+          "Liechtenstein"
+        ],
+        "why": "Vatican City is about 0.44 km²; Monaco is the second smallest."
+      },
+      {
+        "level": "G",
+        "q": "At which type of plate boundary do plates move apart?",
+        "a": "Constructive",
+        "wrong": [
+          "Destructive",
+          "Conservative",
+          "Collision"
+        ],
+        "why": "Magma rises to form new crust, as at the Mid-Atlantic Ridge running through Iceland."
+      },
+      {
+        "level": "G",
+        "q": "What does the Beaufort scale measure?",
+        "a": "Wind speed",
+        "wrong": [
+          "Earthquake size",
+          "Rainfall",
+          "Temperature"
+        ],
+        "why": "It runs from 0 (calm) to 12 (hurricane force); the shipping forecast uses it."
+      },
+      {
+        "level": "P",
+        "q": "What is the capital of New Zealand?",
+        "a": "Wellington",
+        "wrong": [
+          "Auckland",
+          "Christchurch",
+          "Queenstown"
+        ],
+        "why": "Auckland is the biggest city; Wellington is the capital and the world's southernmost capital of a sovereign state."
+      },
+      {
+        "level": "P",
+        "q": "What is the largest desert in the world?",
+        "a": "Antarctica",
+        "wrong": [
+          "The Sahara",
+          "The Gobi",
+          "The Arabian"
+        ],
+        "why": "A desert is defined by low rainfall, not heat; the Sahara is the largest hot desert."
+      },
+      {
+        "level": "P",
+        "q": "How many countries make up the United Kingdom?",
+        "a": "Four",
+        "wrong": [
+          "Three",
+          "Five",
+          "Two"
+        ],
+        "why": "England, Scotland, Wales and Northern Ireland; Great Britain excludes Northern Ireland."
+      },
+      {
+        "level": "P",
+        "q": "Which country has the largest population?",
+        "a": "India",
+        "wrong": [
+          "China",
+          "USA",
+          "Indonesia"
+        ],
+        "why": "India overtook China in 2023, according to UN estimates."
+      },
+      {
+        "level": "G",
+        "q": "Where do oxbow lakes usually form?",
+        "a": "On meanders in a river's lower course",
+        "wrong": [
+          "In glacial valleys",
+          "Behind sand spits",
+          "At river deltas"
+        ],
+        "why": "Erosion narrows a meander's neck until the river cuts through and leaves the loop behind."
+      },
+      {
+        "level": "P",
+        "q": "What is the capital of Turkey?",
+        "a": "Ankara",
+        "wrong": [
+          "Istanbul",
+          "Izmir",
+          "Antalya"
+        ],
+        "why": "Istanbul is the largest city, but Atatürk made Ankara the capital in 1923."
+      },
+      {
+        "level": "P",
+        "q": "Mount Everest sits on the border of Nepal and which other country?",
+        "a": "China",
+        "wrong": [
+          "India",
+          "Bhutan",
+          "Pakistan"
+        ],
+        "why": "The northern side is in Tibet, an autonomous region of China; the summit is about 8,849 m."
+      },
+      {
+        "level": "G",
+        "q": "In which hemisphere is the Tropic of Cancer?",
+        "a": "Northern",
+        "wrong": [
+          "Southern",
+          "Eastern",
+          "Western"
+        ],
+        "why": "It's about 23.4° north; the Tropic of Capricorn is the same distance south."
+      },
+      {
+        "level": "P",
+        "q": "What is the largest lake in the UK by surface area?",
+        "a": "Lough Neagh",
+        "wrong": [
+          "Loch Ness",
+          "Windermere",
+          "Loch Lomond"
+        ],
+        "why": "Lough Neagh in Northern Ireland is the largest by area; Loch Ness holds the most water."
+      },
+      {
+        "level": "P",
+        "q": "What currency does Switzerland use?",
+        "a": "Swiss franc",
+        "wrong": [
+          "Euro",
+          "Krone",
+          "Mark"
+        ],
+        "why": "Switzerland isn't in the EU, so it kept its own currency."
+      },
+      {
+        "level": "G",
+        "q": "Which type of rock forms when magma cools?",
+        "a": "Igneous",
+        "wrong": [
+          "Sedimentary",
+          "Metamorphic",
+          "Limestone"
+        ],
+        "why": "Granite (slow-cooled, big crystals) and basalt (fast-cooled, small crystals) are both igneous."
+      },
+      {
+        "level": "A",
+        "q": "In the Northern Hemisphere, which way does the Coriolis effect deflect winds?",
+        "a": "To the right",
+        "wrong": [
+          "To the left",
+          "Upwards",
+          "It doesn't"
+        ],
+        "why": "Earth's rotation deflects moving air right in the north and left in the south."
+      },
+      {
+        "level": "P",
+        "q": "Which sea lies between Great Britain and Ireland?",
+        "a": "The Irish Sea",
+        "wrong": [
+          "The North Sea",
+          "The English Channel",
+          "The Norwegian Sea"
+        ],
+        "why": "The Isle of Man sits in the middle of it."
+      },
+      {
+        "level": "P",
+        "q": "Which African country has the largest population?",
+        "a": "Nigeria",
+        "wrong": [
+          "Egypt",
+          "Ethiopia",
+          "South Africa"
+        ],
+        "why": "Nigeria has over 200 million people; Lagos is one of Africa's largest cities."
+      },
+      {
+        "level": "P",
+        "q": "What is the capital of Scotland?",
+        "a": "Edinburgh",
+        "wrong": [
+          "Glasgow",
+          "Aberdeen",
+          "Stirling"
+        ],
+        "why": "Glasgow is the largest city; Edinburgh is home to the Scottish Parliament."
+      },
+      {
+        "level": "G",
+        "q": "In which layer of the atmosphere does weather happen?",
+        "a": "Troposphere",
+        "wrong": [
+          "Stratosphere",
+          "Mesosphere",
+          "Thermosphere"
+        ],
+        "why": "It's the lowest layer; the ozone layer sits in the stratosphere above it."
+      },
+      {
+        "level": "P",
+        "q": "What is the world's highest waterfall?",
+        "a": "Angel Falls",
+        "wrong": [
+          "Niagara Falls",
+          "Victoria Falls",
+          "Iguazu Falls"
+        ],
+        "why": "Angel Falls in Venezuela drops about 979 m; Victoria Falls is the largest sheet of falling water."
+      },
+      {
+        "level": "P",
+        "q": "Which is the largest US state by area?",
+        "a": "Alaska",
+        "wrong": [
+          "Texas",
+          "California",
+          "Montana"
+        ],
+        "why": "Alaska is more than twice the size of Texas."
+      }
+    ],
+    "lit": [
+      {
+        "level": "P",
+        "q": "Who wrote Pride and Prejudice?",
+        "a": "Jane Austen",
+        "wrong": [
+          "Charlotte Brontë",
+          "George Eliot",
+          "Mary Shelley"
+        ],
+        "why": "Published in 1813; Austen is on the £10 note."
+      },
+      {
+        "level": "G",
+        "q": "Who wrote An Inspector Calls?",
+        "a": "J. B. Priestley",
+        "wrong": [
+          "Arthur Miller",
+          "Oscar Wilde",
+          "George Orwell"
+        ],
+        "why": "Written in 1945 but set in 1912, it attacks the Birlings' lack of social responsibility."
+      },
+      {
+        "level": "G",
+        "q": "Who wrote A Christmas Carol?",
+        "a": "Charles Dickens",
+        "wrong": [
+          "Thomas Hardy",
+          "Robert Louis Stevenson",
+          "Wilkie Collins"
+        ],
+        "why": "Published in 1843; Scrooge's redemption is a critique of Victorian attitudes to the poor."
+      },
+      {
+        "level": "G",
+        "q": "In Macbeth, who sleepwalks trying to wash imagined blood off her hands?",
+        "a": "Lady Macbeth",
+        "wrong": [
+          "Lady Macduff",
+          "The First Witch",
+          "Hecate"
+        ],
+        "why": "Her guilt surfaces in Act 5, a reversal of her earlier \"a little water clears us\" confidence."
+      },
+      {
+        "level": "G",
+        "q": "Which play features the feuding Montagues and Capulets?",
+        "a": "Romeo and Juliet",
+        "wrong": [
+          "Much Ado About Nothing",
+          "The Merchant of Venice",
+          "Twelfth Night"
+        ],
+        "why": "Set in Verona; the Prologue gives the ending away in the first 14 lines."
+      },
+      {
+        "level": "G",
+        "q": "What separates a simile from a metaphor?",
+        "a": "A simile uses \"like\" or \"as\"",
+        "wrong": [
+          "A simile is always longer",
+          "A metaphor uses \"like\" or \"as\"",
+          "A simile must rhyme"
+        ],
+        "why": "\"Brave as a lion\" is a simile; \"he was a lion in battle\" is a metaphor."
+      },
+      {
+        "level": "G",
+        "q": "How many lines does a sonnet have?",
+        "a": "14",
+        "wrong": [
+          "12",
+          "16",
+          "19"
+        ],
+        "why": "Shakespeare's sonnets are three four-line stanzas plus a closing rhyming couplet."
+      },
+      {
+        "level": "P",
+        "q": "Who wrote Nineteen Eighty-Four?",
+        "a": "George Orwell",
+        "wrong": [
+          "Aldous Huxley",
+          "Ray Bradbury",
+          "H. G. Wells"
+        ],
+        "why": "Published in 1949; it gave us \"Big Brother\", \"thoughtcrime\" and Room 101."
+      },
+      {
+        "level": "G",
+        "q": "How many syllables are in a line of iambic pentameter?",
+        "a": "10",
+        "wrong": [
+          "8",
+          "12",
+          "14"
+        ],
+        "why": "Five iambs, each unstressed then stressed: da-DUM ×5. Shakespeare's default rhythm."
+      },
+      {
+        "level": "P",
+        "q": "Who wrote Frankenstein?",
+        "a": "Mary Shelley",
+        "wrong": [
+          "Bram Stoker",
+          "Percy Shelley",
+          "Edgar Allan Poe"
+        ],
+        "why": "Published in 1818 when she was 20. Frankenstein is the scientist, not the creature."
+      },
+      {
+        "level": "G",
+        "q": "What is onomatopoeia?",
+        "a": "A word that imitates the sound it names",
+        "wrong": [
+          "Giving human traits to objects",
+          "Repeating a starting consonant",
+          "Deliberate exaggeration"
+        ],
+        "why": "Buzz, sizzle and crash. Repeated starting sounds are alliteration; exaggeration is hyperbole."
+      },
+      {
+        "level": "P",
+        "q": "Who created Sherlock Holmes?",
+        "a": "Arthur Conan Doyle",
+        "wrong": [
+          "Agatha Christie",
+          "Wilkie Collins",
+          "G. K. Chesterton"
+        ],
+        "why": "Holmes first appeared in A Study in Scarlet (1887); Christie created Poirot and Miss Marple."
+      },
+      {
+        "level": "A",
+        "q": "What is dramatic irony?",
+        "a": "The audience knows something a character doesn't",
+        "wrong": [
+          "A character says the opposite of what they mean",
+          "An unexpected plot twist",
+          "A tragic hero's fatal flaw"
+        ],
+        "why": "When Romeo thinks Juliet is dead and we know she isn't, that's dramatic irony."
+      },
+      {
+        "level": "P",
+        "q": "Which Dickens novel opens \"It was the best of times, it was the worst of times\"?",
+        "a": "A Tale of Two Cities",
+        "wrong": [
+          "Great Expectations",
+          "Oliver Twist",
+          "Bleak House"
+        ],
+        "why": "Set in London and Paris during the French Revolution."
+      },
+      {
+        "level": "G",
+        "q": "In Of Mice and Men, who is George's travelling companion?",
+        "a": "Lennie",
+        "wrong": [
+          "Curley",
+          "Slim",
+          "Candy"
+        ],
+        "why": "Steinbeck's 1937 novella follows two migrant workers chasing the dream of their own farm."
+      },
+      {
+        "level": "P",
+        "q": "Who wrote The Lord of the Rings?",
+        "a": "J. R. R. Tolkien",
+        "wrong": [
+          "C. S. Lewis",
+          "Philip Pullman",
+          "Terry Pratchett"
+        ],
+        "why": "Tolkien was an Oxford professor; his friend C. S. Lewis wrote the Narnia books."
+      },
+      {
+        "level": "G",
+        "q": "Who wrote Strange Case of Dr Jekyll and Mr Hyde?",
+        "a": "Robert Louis Stevenson",
+        "wrong": [
+          "Oscar Wilde",
+          "H. G. Wells",
+          "Bram Stoker"
+        ],
+        "why": "Published in 1886, it explores the duality of Victorian respectability; Stevenson also wrote Treasure Island."
+      },
+      {
+        "level": "G",
+        "q": "What is personification?",
+        "a": "Giving human qualities to non-human things",
+        "wrong": [
+          "Comparing using \"like\" or \"as\"",
+          "Speaking directly to the audience",
+          "Repeating a phrase"
+        ],
+        "why": "\"The wind howled\" and \"the city never sleeps\" both personify."
+      },
+      {
+        "level": "A",
+        "q": "What do you call a word that reads the same backwards?",
+        "a": "Palindrome",
+        "wrong": [
+          "Anagram",
+          "Homophone",
+          "Acronym"
+        ],
+        "why": "Level, racecar, rotor. An anagram rearranges letters into a new word."
+      },
+      {
+        "level": "G",
+        "q": "\"There\", \"their\" and \"they're\" are examples of what?",
+        "a": "Homophones",
+        "wrong": [
+          "Synonyms",
+          "Antonyms",
+          "Homographs"
+        ],
+        "why": "Same sound, different spelling and meaning."
+      },
+      {
+        "level": "P",
+        "q": "Who wrote Brave New World?",
+        "a": "Aldous Huxley",
+        "wrong": [
+          "George Orwell",
+          "H. G. Wells",
+          "Anthony Burgess"
+        ],
+        "why": "Published in 1932; it imagines control through pleasure, while Orwell's 1984 imagines control through fear."
+      },
+      {
+        "level": "G",
+        "q": "Who wrote the poem Ozymandias?",
+        "a": "Percy Bysshe Shelley",
+        "wrong": [
+          "John Keats",
+          "Lord Byron",
+          "William Wordsworth"
+        ],
+        "why": "A sonnet about a ruined statue: a lesson that power and pride don't last."
+      },
+      {
+        "level": "A",
+        "q": "Which of these is an oxymoron?",
+        "a": "Deafening silence",
+        "wrong": [
+          "Brave as a lion",
+          "The wind howled",
+          "Bang"
+        ],
+        "why": "An oxymoron puts contradictory words side by side, like \"bittersweet\" or \"living dead\"."
+      },
+      {
+        "level": "P",
+        "q": "Where was Shakespeare born?",
+        "a": "Stratford-upon-Avon",
+        "wrong": [
+          "London",
+          "Oxford",
+          "Warwick"
+        ],
+        "why": "Born in 1564 in Warwickshire; he worked in London and died back in Stratford in 1616."
+      },
+      {
+        "level": "P",
+        "q": "Which Dickens orphan asks \"Please, sir, I want some more\"?",
+        "a": "Oliver Twist",
+        "wrong": [
+          "Pip",
+          "David Copperfield",
+          "Tiny Tim"
+        ],
+        "why": "He asks in the workhouse; the book attacked the 1834 Poor Law."
+      },
+      {
+        "level": "G",
+        "q": "What does the apostrophe in \"the dogs' bowls\" show?",
+        "a": "The bowls belong to more than one dog",
+        "wrong": [
+          "The bowls belong to one dog",
+          "A missing letter",
+          "That \"dogs\" is plural only"
+        ],
+        "why": "For plurals ending in s, the apostrophe goes after the s; \"the dog's bowl\" means one dog."
+      },
+      {
+        "level": "P",
+        "q": "Who wrote The Great Gatsby?",
+        "a": "F. Scott Fitzgerald",
+        "wrong": [
+          "Ernest Hemingway",
+          "John Steinbeck",
+          "William Faulkner"
+        ],
+        "why": "Published in 1925, a portrait of excess in Jazz Age New York."
+      },
+      {
+        "level": "A",
+        "q": "What do you call a narrator whose account can't be trusted?",
+        "a": "An unreliable narrator",
+        "wrong": [
+          "An omniscient narrator",
+          "A second-person narrator",
+          "An epistolary narrator"
+        ],
+        "why": "Their bias, ignorance or lies shape the story; omniscient narrators know everything."
+      },
+      {
+        "level": "P",
+        "q": "Who wrote Dracula?",
+        "a": "Bram Stoker",
+        "wrong": [
+          "Mary Shelley",
+          "Oscar Wilde",
+          "Arthur Conan Doyle"
+        ],
+        "why": "Published in 1897; Count Dracula comes ashore at Whitby in North Yorkshire."
+      },
+      {
+        "level": "P",
+        "q": "Animal Farm is an allegory of what?",
+        "a": "The Russian Revolution and Stalinism",
+        "wrong": [
+          "The French Revolution",
+          "The Second World War",
+          "The British Empire"
+        ],
+        "why": "Napoleon the pig represents Stalin and Snowball represents Trotsky."
+      }
+    ],
+    "mth": [
+      {
+        "level": "G",
+        "q": "What is 15% of 80?",
+        "a": "12",
+        "wrong": [
+          "8",
+          "15",
+          "10"
+        ],
+        "why": "10% is 8, 5% is 4, so 15% is 12. Splitting into 10% and 5% is the quickest mental route."
+      },
+      {
+        "level": "G",
+        "q": "What is π to two decimal places?",
+        "a": "3.14",
+        "wrong": [
+          "3.16",
+          "3.41",
+          "3.12"
+        ],
+        "why": "π is the ratio of a circle's circumference to its diameter, and it never ends or repeats."
+      },
+      {
+        "level": "G",
+        "q": "What is the square root of 144?",
+        "a": "12",
+        "wrong": [
+          "14",
+          "11",
+          "72"
+        ],
+        "why": "12 × 12 = 144; 144 is also called a gross."
+      },
+      {
+        "level": "G",
+        "q": "What do the interior angles of a triangle add up to?",
+        "a": "180°",
+        "wrong": [
+          "360°",
+          "90°",
+          "270°"
+        ],
+        "why": "Any quadrilateral adds up to 360° because it splits into two triangles."
+      },
+      {
+        "level": "G",
+        "q": "A right-angled triangle has short sides of 3 and 4. How long is the hypotenuse?",
+        "a": "5",
+        "wrong": [
+          "6",
+          "7",
+          "25"
+        ],
+        "why": "Pythagoras: 3² + 4² = 9 + 16 = 25, and √25 = 5."
+      },
+      {
+        "level": "G",
+        "q": "What is the formula for the area of a circle?",
+        "a": "πr²",
+        "wrong": [
+          "2πr",
+          "πd",
+          "½bh"
+        ],
+        "why": "2πr (or πd) is the circumference; ½bh is the area of a triangle."
+      },
+      {
+        "level": "G",
+        "q": "Which of these is a prime number?",
+        "a": "29",
+        "wrong": [
+          "27",
+          "33",
+          "39"
+        ],
+        "why": "27 = 3 × 9, 33 = 3 × 11 and 39 = 3 × 13; 29 has no factors besides 1 and itself."
+      },
+      {
+        "level": "G",
+        "q": "£100 earns 5% compound interest a year. What is it worth after 2 years?",
+        "a": "£110.25",
+        "wrong": [
+          "£110.00",
+          "£105.00",
+          "£115.50"
+        ],
+        "why": "Year 1 gives £105; year 2 earns 5% of £105, not £100. Interest earning interest is compounding."
+      },
+      {
+        "level": "P",
+        "q": "How many sides does a hexagon have?",
+        "a": "6",
+        "wrong": [
+          "5",
+          "7",
+          "8"
+        ],
+        "why": "Pentagon 5, hexagon 6, heptagon 7, octagon 8. Honeycombs are hexagons."
+      },
+      {
+        "level": "G",
+        "q": "What is 0.125 as a fraction?",
+        "a": "1/8",
+        "wrong": [
+          "1/4",
+          "1/6",
+          "1/12"
+        ],
+        "why": "Worth knowing: 1/8 = 0.125, 1/4 = 0.25, 3/8 = 0.375."
+      },
+      {
+        "level": "A",
+        "q": "What is the derivative of x²?",
+        "a": "2x",
+        "wrong": [
+          "x",
+          "x³/3",
+          "2"
+        ],
+        "why": "Bring the power down and reduce it by one; x³/3 is the integral."
+      },
+      {
+        "level": "A",
+        "q": "What is log₁₀(1000)?",
+        "a": "3",
+        "wrong": [
+          "10",
+          "100",
+          "30"
+        ],
+        "why": "10³ = 1000. Logs ask \"what power gives this number?\""
+      },
+      {
+        "level": "G",
+        "q": "What is the mean of 2, 4, 6 and 8?",
+        "a": "5",
+        "wrong": [
+          "4",
+          "6",
+          "20"
+        ],
+        "why": "Add them up (20) and divide by how many there are (4)."
+      },
+      {
+        "level": "P",
+        "q": "How many seconds are in an hour?",
+        "a": "3,600",
+        "wrong": [
+          "360",
+          "6,000",
+          "60,000"
+        ],
+        "why": "60 × 60; there are 86,400 seconds in a day."
+      },
+      {
+        "level": "G",
+        "q": "A price rises by 10% then falls by 10%. Where does it end up?",
+        "a": "1% lower than it started",
+        "wrong": [
+          "Back where it started",
+          "1% higher",
+          "10% lower"
+        ],
+        "why": "£100 becomes £110, then falls 10% of £110 (£11) to £99. The second percentage applies to a bigger number."
+      },
+      {
+        "level": "P",
+        "q": "What does APR stand for on a loan or credit card?",
+        "a": "Annual percentage rate",
+        "wrong": [
+          "Average payment rate",
+          "Annual payment ratio",
+          "Agreed principal rate"
+        ],
+        "why": "It's the yearly cost of borrowing including fees, so it's the fair way to compare deals."
+      },
+      {
+        "level": "P",
+        "q": "What is the standard UK Personal Allowance for 2026/27?",
+        "a": "£12,570",
+        "wrong": [
+          "£10,000",
+          "£15,000",
+          "£12,750"
+        ],
+        "why": "You pay no income tax on the first £12,570; it has been frozen since 2021 and shrinks for incomes above £100,000."
+      },
+      {
+        "level": "P",
+        "q": "What is the basic rate of income tax in England?",
+        "a": "20%",
+        "wrong": [
+          "10%",
+          "25%",
+          "15%"
+        ],
+        "why": "Higher rate is 40% and additional rate 45%; Scotland has its own bands."
+      },
+      {
+        "level": "G",
+        "q": "Split £50 in the ratio 2:3. What are the two shares?",
+        "a": "£20 and £30",
+        "wrong": [
+          "£25 and £25",
+          "£10 and £40",
+          "£15 and £35"
+        ],
+        "why": "5 parts in total, so each part is £10: 2 parts is £20 and 3 parts is £30."
+      },
+      {
+        "level": "A",
+        "q": "What does the Bank of England aim to keep CPI inflation at?",
+        "a": "2%",
+        "wrong": [
+          "0%",
+          "5%",
+          "10%"
+        ],
+        "why": "Inflation is the general rise in prices; the Bank raises interest rates to slow it down."
+      },
+      {
+        "level": "G",
+        "q": "How many degrees are in a full turn?",
+        "a": "360°",
+        "wrong": [
+          "180°",
+          "90°",
+          "400°"
+        ],
+        "why": "A right angle is 90° and a straight line is 180°."
+      },
+      {
+        "level": "G",
+        "q": "What is the volume of a cube with 3 cm sides?",
+        "a": "27 cm³",
+        "wrong": [
+          "9 cm³",
+          "18 cm³",
+          "81 cm³"
+        ],
+        "why": "3 × 3 × 3 = 27; 9 cm² would be the area of one face."
+      },
+      {
+        "level": "A",
+        "q": "What do the interior angles of a hexagon add up to?",
+        "a": "720°",
+        "wrong": [
+          "540°",
+          "1,080°",
+          "360°"
+        ],
+        "why": "Use (n − 2) × 180: (6 − 2) × 180 = 720°."
+      },
+      {
+        "level": "P",
+        "q": "What is 50 in Roman numerals?",
+        "a": "L",
+        "wrong": [
+          "C",
+          "D",
+          "X"
+        ],
+        "why": "I 1, V 5, X 10, L 50, C 100, D 500, M 1000."
+      },
+      {
+        "level": "P",
+        "q": "How many pounds are in a stone?",
+        "a": "14",
+        "wrong": [
+          "12",
+          "16",
+          "10"
+        ],
+        "why": "A 12-stone person weighs 168 lb, or about 76 kg."
+      },
+      {
+        "level": "G",
+        "q": "One kilometre is roughly how many miles?",
+        "a": "0.62",
+        "wrong": [
+          "1.6",
+          "0.5",
+          "0.8"
+        ],
+        "why": "A mile is about 1.6 km, so a 5K run is about 3.1 miles."
+      },
+      {
+        "level": "A",
+        "q": "You flip two fair coins. What's the chance of two heads?",
+        "a": "1/4",
+        "wrong": [
+          "1/2",
+          "1/3",
+          "1/8"
+        ],
+        "why": "Multiply independent probabilities: ½ × ½. The outcomes are HH, HT, TH and TT."
+      },
+      {
+        "level": "P",
+        "q": "How many is a baker's dozen?",
+        "a": "13",
+        "wrong": [
+          "12",
+          "14",
+          "24"
+        ],
+        "why": "Bakers added an extra loaf so they couldn't be accused of short-changing customers."
+      },
+      {
+        "level": "G",
+        "q": "What is 3,400,000 in standard form?",
+        "a": "3.4 × 10⁶",
+        "wrong": [
+          "34 × 10⁵",
+          "3.4 × 10⁵",
+          "3.4 × 10⁷"
+        ],
+        "why": "The first number must be between 1 and 10; the decimal point moves six places."
+      },
+      {
+        "level": "A",
+        "q": "By the \"rule of 72\", about how long does money take to double at 6% a year?",
+        "a": "12 years",
+        "wrong": [
+          "6 years",
+          "20 years",
+          "72 years"
+        ],
+        "why": "Divide 72 by the interest rate: a quick way to see how compounding adds up."
+      }
+    ],
+    "bod": [
+      {
+        "level": "P",
+        "q": "How many bones are in an adult human body?",
+        "a": "206",
+        "wrong": [
+          "212",
+          "186",
+          "300"
+        ],
+        "why": "Babies have around 300, but many fuse together as they grow."
+      },
+      {
+        "level": "P",
+        "q": "What is the largest organ of the human body?",
+        "a": "Skin",
+        "wrong": [
+          "Liver",
+          "Brain",
+          "Lungs"
+        ],
+        "why": "Skin weighs several kilograms; the liver is the largest internal organ."
+      },
+      {
+        "level": "G",
+        "q": "Which blood vessels carry blood away from the heart?",
+        "a": "Arteries",
+        "wrong": [
+          "Veins",
+          "Capillaries",
+          "Venules"
+        ],
+        "why": "A for arteries, A for away. Veins carry blood back; capillaries do the exchanging."
+      },
+      {
+        "level": "G",
+        "q": "Which organ produces insulin?",
+        "a": "Pancreas",
+        "wrong": [
+          "Liver",
+          "Kidneys",
+          "Stomach"
+        ],
+        "why": "Insulin lowers blood sugar by helping cells absorb glucose."
+      },
+      {
+        "level": "P",
+        "q": "What is the smallest bone in the human body?",
+        "a": "Stapes",
+        "wrong": [
+          "Malleus",
+          "Incus",
+          "Coccyx"
+        ],
+        "why": "The stapes (stirrup) in the middle ear is about 3 mm long."
+      },
+      {
+        "level": "G",
+        "q": "Which molecule in red blood cells carries oxygen?",
+        "a": "Haemoglobin",
+        "wrong": [
+          "Plasma",
+          "Insulin",
+          "Fibrin"
+        ],
+        "why": "It contains iron, which is why iron deficiency (anaemia) makes you tired."
+      },
+      {
+        "level": "P",
+        "q": "Besides 999, which number calls UK emergency services?",
+        "a": "112",
+        "wrong": [
+          "111",
+          "911",
+          "101"
+        ],
+        "why": "112 works across Europe; 111 is NHS non-emergency and 101 is police non-emergency."
+      },
+      {
+        "level": "P",
+        "q": "Which number do you call for urgent but non-emergency NHS advice?",
+        "a": "111",
+        "wrong": [
+          "101",
+          "999",
+          "112"
+        ],
+        "why": "Use 111 when it's urgent but not life-threatening; it can book you into urgent care."
+      },
+      {
+        "level": "G",
+        "q": "What do antibiotics treat?",
+        "a": "Bacterial infections",
+        "wrong": [
+          "Viral infections such as colds",
+          "Allergies",
+          "Hay fever"
+        ],
+        "why": "They don't work on viruses; overusing them breeds resistant bacteria."
+      },
+      {
+        "level": "G",
+        "q": "What is normal human body temperature?",
+        "a": "About 37°C",
+        "wrong": [
+          "About 35°C",
+          "About 39°C",
+          "About 40°C"
+        ],
+        "why": "A fever is generally 38°C or above."
+      },
+      {
+        "level": "P",
+        "q": "What is the UK's weekly low-risk alcohol guideline?",
+        "a": "14 units",
+        "wrong": [
+          "21 units",
+          "10 units",
+          "28 units"
+        ],
+        "why": "For men and women alike, spread over three or more days. A pint of normal-strength lager is about 2 units."
+      },
+      {
+        "level": "G",
+        "q": "Which organ makes bile?",
+        "a": "Liver",
+        "wrong": [
+          "Gallbladder",
+          "Pancreas",
+          "Stomach"
+        ],
+        "why": "The liver makes it and the gallbladder stores it; bile breaks fat into small droplets."
+      },
+      {
+        "level": "G",
+        "q": "Which chamber of the heart pumps blood round the body?",
+        "a": "Left ventricle",
+        "wrong": [
+          "Right ventricle",
+          "Left atrium",
+          "Right atrium"
+        ],
+        "why": "It has the thickest wall; the right ventricle only has to pump to the lungs."
+      },
+      {
+        "level": "G",
+        "q": "Which vitamin does your skin make in sunlight?",
+        "a": "Vitamin D",
+        "wrong": [
+          "Vitamin C",
+          "Vitamin A",
+          "Vitamin B12"
+        ],
+        "why": "The NHS advises considering a supplement in autumn and winter, when UK sunlight is too weak."
+      },
+      {
+        "level": "G",
+        "q": "Which disease is caused by a lack of vitamin C?",
+        "a": "Scurvy",
+        "wrong": [
+          "Rickets",
+          "Anaemia",
+          "Beriberi"
+        ],
+        "why": "Sailors ate citrus to prevent it, hence the nickname \"limeys\". Rickets comes from a lack of vitamin D."
+      },
+      {
+        "level": "A",
+        "q": "What is a normal resting heart rate for an adult?",
+        "a": "60–100 beats per minute",
+        "wrong": [
+          "30–50 beats per minute",
+          "100–140 beats per minute",
+          "140–180 beats per minute"
+        ],
+        "why": "Very fit people can sit below 60 quite safely."
+      },
+      {
+        "level": "G",
+        "q": "Where in the lungs does gas exchange happen?",
+        "a": "Alveoli",
+        "wrong": [
+          "Bronchi",
+          "Trachea",
+          "Diaphragm"
+        ],
+        "why": "Millions of tiny air sacs with thin walls and a big surface area, wrapped in capillaries."
+      },
+      {
+        "level": "P",
+        "q": "How fast should chest compressions be during adult CPR?",
+        "a": "100–120 per minute",
+        "wrong": [
+          "60–80 per minute",
+          "30 per minute",
+          "150–180 per minute"
+        ],
+        "why": "About two a second, pressing 5–6 cm deep; the beat of \"Stayin' Alive\" is the classic guide."
+      },
+      {
+        "level": "P",
+        "q": "In the FAST stroke check, what does the T stand for?",
+        "a": "Time to call 999",
+        "wrong": [
+          "Temperature",
+          "Tongue",
+          "Tiredness"
+        ],
+        "why": "Face drooping, Arm weakness, Speech problems, Time to call 999. Speed saves brain tissue."
+      },
+      {
+        "level": "G",
+        "q": "What is the longest bone in the human body?",
+        "a": "Femur",
+        "wrong": [
+          "Tibia",
+          "Humerus",
+          "Fibula"
+        ],
+        "why": "The thigh bone, about a quarter of your height."
+      },
+      {
+        "level": "G",
+        "q": "Which blood type is the universal red-cell donor?",
+        "a": "O negative",
+        "wrong": [
+          "AB positive",
+          "A negative",
+          "O positive"
+        ],
+        "why": "O negative red cells can go to almost anyone; AB positive patients can receive any type."
+      },
+      {
+        "level": "A",
+        "q": "What is the basic cause of type 1 diabetes?",
+        "a": "The immune system destroys insulin-making cells",
+        "wrong": [
+          "Eating too much sugar",
+          "Insulin stops working in the body's cells",
+          "A vitamin deficiency"
+        ],
+        "why": "Type 1 is autoimmune and needs insulin; type 2 involves insulin resistance and is linked to lifestyle."
+      },
+      {
+        "level": "G",
+        "q": "What is the kidneys' main job?",
+        "a": "Filtering blood and making urine",
+        "wrong": [
+          "Making bile",
+          "Pumping blood",
+          "Producing insulin"
+        ],
+        "why": "They also balance water and salts in the body."
+      },
+      {
+        "level": "P",
+        "q": "How many teeth does a full adult set have?",
+        "a": "32",
+        "wrong": [
+          "28",
+          "30",
+          "36"
+        ],
+        "why": "Including four wisdom teeth; children have 20 milk teeth."
+      },
+      {
+        "level": "G",
+        "q": "Which part of the eye controls how much light gets in?",
+        "a": "Iris",
+        "wrong": [
+          "Lens",
+          "Retina",
+          "Cornea"
+        ],
+        "why": "The coloured iris widens or narrows the pupil; the lens focuses light onto the retina."
+      },
+      {
+        "level": "P",
+        "q": "How many portions of fruit and veg a day does the NHS recommend?",
+        "a": "At least 5",
+        "wrong": [
+          "3",
+          "7",
+          "10"
+        ],
+        "why": "An 80 g portion counts; fruit juice only counts once a day."
+      },
+      {
+        "level": "A",
+        "q": "What is the gap between two nerve cells called?",
+        "a": "Synapse",
+        "wrong": [
+          "Axon",
+          "Dendrite",
+          "Myelin sheath"
+        ],
+        "why": "Chemical neurotransmitters carry the signal across it."
+      },
+      {
+        "level": "G",
+        "q": "How do vaccines protect you?",
+        "a": "They train your immune system to recognise a germ",
+        "wrong": [
+          "They kill bacteria directly",
+          "They act as painkillers",
+          "They replace white blood cells"
+        ],
+        "why": "You make antibodies and memory cells without catching the disease itself."
+      },
+      {
+        "level": "P",
+        "q": "What position do you put someone in if they're unconscious but breathing?",
+        "a": "The recovery position, on their side",
+        "wrong": [
+          "On their back",
+          "Face down",
+          "Sitting upright"
+        ],
+        "why": "On their side keeps the airway clear so they don't choke on vomit."
+      },
+      {
+        "level": "G",
+        "q": "What does the diaphragm do when you breathe in?",
+        "a": "Contracts and flattens",
+        "wrong": [
+          "Relaxes and domes upwards",
+          "Stays still",
+          "Squeezes the lungs"
+        ],
+        "why": "More chest space lowers the pressure, so air rushes in."
+      }
+    ],
+    "gov": [
+      {
+        "level": "P",
+        "q": "How many MPs sit in the House of Commons?",
+        "a": "650",
+        "wrong": [
+          "600",
+          "635",
+          "700"
+        ],
+        "why": "One for each constituency; a party needs 326 seats for a bare majority."
+      },
+      {
+        "level": "G",
+        "q": "Who is the UK's head of state?",
+        "a": "The monarch",
+        "wrong": [
+          "The Prime Minister",
+          "The Speaker",
+          "The Lord Chancellor"
+        ],
+        "why": "The UK is a constitutional monarchy: the monarch reigns and the government rules."
+      },
+      {
+        "level": "P",
+        "q": "Who lives at 11 Downing Street?",
+        "a": "The Chancellor of the Exchequer",
+        "wrong": [
+          "The Prime Minister",
+          "The Home Secretary",
+          "The Speaker"
+        ],
+        "why": "Number 10 is the PM's; the Chancellor runs the Treasury and delivers the Budget."
+      },
+      {
+        "level": "P",
+        "q": "What is the longest a UK Parliament can last before an election?",
+        "a": "5 years",
+        "wrong": [
+          "4 years",
+          "6 years",
+          "7 years"
+        ],
+        "why": "Parliament dissolves automatically five years after it first met if no election is called sooner."
+      },
+      {
+        "level": "G",
+        "q": "Which chamber of the UK Parliament is not elected?",
+        "a": "House of Lords",
+        "wrong": [
+          "House of Commons",
+          "Both are elected",
+          "Neither is elected"
+        ],
+        "why": "Peers are appointed or sit by inheritance or as bishops; the Commons can override the Lords."
+      },
+      {
+        "level": "G",
+        "q": "When did the UK Supreme Court start work?",
+        "a": "2009",
+        "wrong": [
+          "1998",
+          "1215",
+          "1973"
+        ],
+        "why": "It took over the House of Lords' role as the top court for appeals."
+      },
+      {
+        "level": "G",
+        "q": "Where does the Northern Ireland Assembly sit?",
+        "a": "Stormont",
+        "wrong": [
+          "Holyrood",
+          "The Senedd",
+          "Westminster"
+        ],
+        "why": "Holyrood is the Scottish Parliament's building and the Senedd is the Welsh Parliament."
+      },
+      {
+        "level": "P",
+        "q": "What is the Welsh Parliament called?",
+        "a": "The Senedd",
+        "wrong": [
+          "The Dáil",
+          "Stormont",
+          "Holyrood"
+        ],
+        "why": "The Dáil is Ireland's lower house, in Dublin."
+      },
+      {
+        "level": "G",
+        "q": "How does first-past-the-post work?",
+        "a": "The candidate with the most votes in each area wins",
+        "wrong": [
+          "Seats are shared by national vote share",
+          "Voters rank candidates",
+          "The top two candidates hold a run-off"
+        ],
+        "why": "It's used for UK general elections; a winner needs the most votes, not a majority."
+      },
+      {
+        "level": "A",
+        "q": "What are the three branches in the separation of powers?",
+        "a": "Legislature, executive and judiciary",
+        "wrong": [
+          "Commons, Lords and monarch",
+          "Police, courts and prisons",
+          "Local, devolved and national"
+        ],
+        "why": "Lawmakers, government and courts check each other so no single body holds all power."
+      },
+      {
+        "level": "P",
+        "q": "Who chairs debates in the House of Commons?",
+        "a": "The Speaker",
+        "wrong": [
+          "The Prime Minister",
+          "Black Rod",
+          "The Leader of the House"
+        ],
+        "why": "The Speaker gives up party loyalty and calls \"Order!\""
+      },
+      {
+        "level": "G",
+        "q": "What final step turns a bill into an Act of Parliament?",
+        "a": "Royal Assent",
+        "wrong": [
+          "A third reading",
+          "A referendum",
+          "Publication in Hansard"
+        ],
+        "why": "The monarch signs it off; the last refusal was in 1708, under Queen Anne."
+      },
+      {
+        "level": "A",
+        "q": "What is the standard of proof in a civil case?",
+        "a": "On the balance of probabilities",
+        "wrong": [
+          "Beyond reasonable doubt",
+          "Certainty",
+          "On the judge's opinion"
+        ],
+        "why": "Civil means \"more likely than not\"; criminal cases need proof beyond reasonable doubt."
+      },
+      {
+        "level": "P",
+        "q": "What is the age of criminal responsibility in England and Wales?",
+        "a": "10",
+        "wrong": [
+          "12",
+          "14",
+          "16"
+        ],
+        "why": "It's 12 in Scotland, one of the lowest in Europe."
+      },
+      {
+        "level": "P",
+        "q": "How many jurors sit on a Crown Court jury in England and Wales?",
+        "a": "12",
+        "wrong": [
+          "15",
+          "10",
+          "9"
+        ],
+        "why": "A majority verdict of 10 to 2 can be allowed; Scotland's juries have 15."
+      },
+      {
+        "level": "G",
+        "q": "Who sets the UK's base interest rate?",
+        "a": "The Bank of England",
+        "wrong": [
+          "The Treasury",
+          "The Prime Minister",
+          "Parliament"
+        ],
+        "why": "The Monetary Policy Committee has been independent of government since 1997."
+      },
+      {
+        "level": "P",
+        "q": "How long can police usually hold you without charge in England and Wales?",
+        "a": "24 hours",
+        "wrong": [
+          "12 hours",
+          "48 hours",
+          "7 days"
+        ],
+        "why": "It can be extended to 36 hours, or 96 with a court's approval; terrorism cases allow longer."
+      },
+      {
+        "level": "A",
+        "q": "Which Act brought the European Convention on Human Rights into UK law?",
+        "a": "Human Rights Act 1998",
+        "wrong": [
+          "Magna Carta",
+          "Equality Act 2010",
+          "European Communities Act 1972"
+        ],
+        "why": "It lets people bring human rights cases in UK courts; the Convention is separate from the EU."
+      },
+      {
+        "level": "P",
+        "q": "On what date did the UK formally leave the EU?",
+        "a": "31 January 2020",
+        "wrong": [
+          "23 June 2016",
+          "29 March 2019",
+          "31 December 2020"
+        ],
+        "why": "The referendum was in 2016; the transition period ended on 31 December 2020."
+      },
+      {
+        "level": "G",
+        "q": "What is Hansard?",
+        "a": "The official record of what's said in Parliament",
+        "wrong": [
+          "The Prime Minister's diary",
+          "The Budget statement",
+          "A parliamentary committee"
+        ],
+        "why": "It's named after Thomas Hansard, its early printer, and can be searched online."
+      },
+      {
+        "level": "P",
+        "q": "How many members sit in the Scottish Parliament?",
+        "a": "129",
+        "wrong": [
+          "650",
+          "60",
+          "96"
+        ],
+        "why": "MSPs are elected by a mixed system that blends constituency and list seats."
+      },
+      {
+        "level": "G",
+        "q": "On which day is Prime Minister's Questions?",
+        "a": "Wednesday",
+        "wrong": [
+          "Monday",
+          "Tuesday",
+          "Friday"
+        ],
+        "why": "It runs at noon for about 30 minutes while the Commons is sitting."
+      },
+      {
+        "level": "A",
+        "q": "What is a statutory instrument?",
+        "a": "Secondary law made by ministers under powers in an Act",
+        "wrong": [
+          "A type of court order",
+          "A bill from a backbench MP",
+          "A royal decree"
+        ],
+        "why": "Parliament passes the framework Act and ministers fill in the details: thousands are made each year."
+      },
+      {
+        "level": "P",
+        "q": "Who writes the King's Speech at the State Opening of Parliament?",
+        "a": "The government",
+        "wrong": [
+          "The King",
+          "The Speaker",
+          "The House of Lords"
+        ],
+        "why": "The monarch reads it out, but it sets out the government's planned laws."
+      },
+      {
+        "level": "G",
+        "q": "Under the Consumer Rights Act, how long do you have to reject faulty goods for a full refund?",
+        "a": "30 days",
+        "wrong": [
+          "14 days",
+          "7 days",
+          "90 days"
+        ],
+        "why": "After that the seller usually gets one chance to repair or replace first."
+      },
+      {
+        "level": "G",
+        "q": "What cooling-off period do you usually get to cancel an online purchase?",
+        "a": "14 days",
+        "wrong": [
+          "7 days",
+          "30 days",
+          "28 days"
+        ],
+        "why": "It's under the Consumer Contracts Regulations, and covers changing your mind, not just faults."
+      },
+      {
+        "level": "P",
+        "q": "What is the highest court in the UK?",
+        "a": "The Supreme Court",
+        "wrong": [
+          "The Court of Appeal",
+          "The High Court",
+          "The Crown Court"
+        ],
+        "why": "It sits in Middlesex Guildhall, opposite Parliament Square."
+      },
+      {
+        "level": "A",
+        "q": "What does habeas corpus protect against?",
+        "a": "Being detained unlawfully",
+        "wrong": [
+          "Unfair taxes",
+          "Censorship",
+          "Search without a warrant"
+        ],
+        "why": "It requires a detained person to be brought before a court; England set it down in law in 1679."
+      },
+      {
+        "level": "P",
+        "q": "What is the minimum age to buy alcohol in the UK?",
+        "a": "18",
+        "wrong": [
+          "16",
+          "21",
+          "17"
+        ],
+        "why": "16 and 17-year-olds can drink beer, wine or cider with a meal if an adult buys it."
+      },
+      {
+        "level": "G",
+        "q": "What does a select committee do?",
+        "a": "Scrutinises government departments",
+        "wrong": [
+          "Selects new MPs",
+          "Chooses judges",
+          "Writes the Budget"
+        ],
+        "why": "Cross-party groups of MPs question ministers and officials and publish reports."
+      }
+    ],
+    "art": [
+      {
+        "level": "P",
+        "q": "Who painted the Mona Lisa?",
+        "a": "Leonardo da Vinci",
+        "wrong": [
+          "Michelangelo",
+          "Raphael",
+          "Titian"
+        ],
+        "why": "It hangs in the Louvre; it was stolen in 1911, which made it even more famous."
+      },
+      {
+        "level": "P",
+        "q": "Who painted The Starry Night?",
+        "a": "Vincent van Gogh",
+        "wrong": [
+          "Claude Monet",
+          "Paul Gauguin",
+          "Paul Cézanne"
+        ],
+        "why": "He painted it in 1889 while staying in an asylum in Saint-Rémy."
+      },
+      {
+        "level": "P",
+        "q": "Who painted the ceiling of the Sistine Chapel?",
+        "a": "Michelangelo",
+        "wrong": [
+          "Raphael",
+          "Leonardo da Vinci",
+          "Botticelli"
+        ],
+        "why": "Despite the legend, he painted it standing on scaffolding, not lying down, between 1508 and 1512."
+      },
+      {
+        "level": "P",
+        "q": "How many players does each football team have on the pitch?",
+        "a": "11",
+        "wrong": [
+          "10",
+          "12",
+          "9"
+        ],
+        "why": "Including the goalkeeper; a team needs at least 7 to carry on a match."
+      },
+      {
+        "level": "P",
+        "q": "How many players does a rugby union team field?",
+        "a": "15",
+        "wrong": [
+          "13",
+          "11",
+          "7"
+        ],
+        "why": "Rugby league has 13 players; rugby sevens, the Olympic version, has 7."
+      },
+      {
+        "level": "P",
+        "q": "Who composed The Four Seasons?",
+        "a": "Antonio Vivaldi",
+        "wrong": [
+          "J. S. Bach",
+          "Mozart",
+          "Handel"
+        ],
+        "why": "Four violin concertos from about 1720, one for each season."
+      },
+      {
+        "level": "P",
+        "q": "Which composer kept writing major works after going deaf?",
+        "a": "Beethoven",
+        "wrong": [
+          "Mozart",
+          "Chopin",
+          "Haydn"
+        ],
+        "why": "His Ninth Symphony, which ends with the Ode to Joy, came when he was almost totally deaf."
+      },
+      {
+        "level": "P",
+        "q": "How many strings does a standard guitar have?",
+        "a": "6",
+        "wrong": [
+          "4",
+          "5",
+          "7"
+        ],
+        "why": "A standard bass has 4; standard guitar tuning is E A D G B E."
+      },
+      {
+        "level": "P",
+        "q": "How many rings are on the Olympic flag?",
+        "a": "5",
+        "wrong": [
+          "4",
+          "6",
+          "7"
+        ],
+        "why": "They stand for the five inhabited continents joined by sport."
+      },
+      {
+        "level": "P",
+        "q": "In which city is the Louvre?",
+        "a": "Paris",
+        "wrong": [
+          "Rome",
+          "Madrid",
+          "Brussels"
+        ],
+        "why": "It's the world's most visited museum, entered through I. M. Pei's glass pyramid."
+      },
+      {
+        "level": "P",
+        "q": "Which city were The Beatles from?",
+        "a": "Liverpool",
+        "wrong": [
+          "Manchester",
+          "London",
+          "Birmingham"
+        ],
+        "why": "They made their name at the Cavern Club; Liverpool's airport is named after John Lennon."
+      },
+      {
+        "level": "P",
+        "q": "Which artist is famous for paintings of soup cans?",
+        "a": "Andy Warhol",
+        "wrong": [
+          "Roy Lichtenstein",
+          "David Hockney",
+          "Jackson Pollock"
+        ],
+        "why": "Campbell's Soup Cans (1962) is a landmark of Pop Art."
+      },
+      {
+        "level": "P",
+        "q": "In snooker, which colour ball is worth the most?",
+        "a": "Black",
+        "wrong": [
+          "Pink",
+          "Blue",
+          "Green"
+        ],
+        "why": "Reds 1, yellow 2, green 3, brown 4, blue 5, pink 6, black 7; a maximum break is 147."
+      },
+      {
+        "level": "P",
+        "q": "What is the highest checkout possible with three darts?",
+        "a": "170",
+        "wrong": [
+          "180",
+          "160",
+          "171"
+        ],
+        "why": "Treble 20, treble 20, bullseye; 180 is the highest score but you must finish on a double."
+      },
+      {
+        "level": "P",
+        "q": "What surface is Wimbledon played on?",
+        "a": "Grass",
+        "wrong": [
+          "Clay",
+          "Hard court",
+          "Carpet"
+        ],
+        "why": "It's the oldest tennis tournament; the French Open is on clay and the US and Australian Opens on hard courts."
+      },
+      {
+        "level": "P",
+        "q": "Which river does Shakespeare's Globe stand beside?",
+        "a": "The Thames",
+        "wrong": [
+          "The Avon",
+          "The Severn",
+          "The Cam"
+        ],
+        "why": "The rebuilt Globe opened in 1997 on Bankside, near the original site."
+      },
+      {
+        "level": "P",
+        "q": "How many balls are in an over in cricket?",
+        "a": "6",
+        "wrong": [
+          "5",
+          "8",
+          "10"
+        ],
+        "why": "Not counting wides and no-balls; The Hundred uses sets of 5 instead."
+      },
+      {
+        "level": "P",
+        "q": "Who is king of the gods in Greek mythology?",
+        "a": "Zeus",
+        "wrong": [
+          "Poseidon",
+          "Apollo",
+          "Hades"
+        ],
+        "why": "His Roman equivalent is Jupiter; Poseidon rules the sea and Hades the underworld."
+      },
+      {
+        "level": "P",
+        "q": "What is the Roman name for Ares, god of war?",
+        "a": "Mars",
+        "wrong": [
+          "Mercury",
+          "Jupiter",
+          "Vulcan"
+        ],
+        "why": "The planet and the month of March are named after him."
+      },
+      {
+        "level": "P",
+        "q": "What are the traditional primary colours in painting?",
+        "a": "Red, yellow and blue",
+        "wrong": [
+          "Red, green and blue",
+          "Cyan, magenta and yellow",
+          "Orange, green and purple"
+        ],
+        "why": "For light (screens) it's red, green and blue; printers use cyan, magenta and yellow."
+      },
+      {
+        "level": "P",
+        "q": "Who designed St Paul's Cathedral?",
+        "a": "Christopher Wren",
+        "wrong": [
+          "Inigo Jones",
+          "John Nash",
+          "Charles Barry"
+        ],
+        "why": "Built after the Great Fire of 1666; Wren is buried inside."
+      },
+      {
+        "level": "P",
+        "q": "How many keys does a standard piano have?",
+        "a": "88",
+        "wrong": [
+          "76",
+          "92",
+          "64"
+        ],
+        "why": "52 white and 36 black."
+      },
+      {
+        "level": "P",
+        "q": "Which country hosted the first football World Cup, in 1930?",
+        "a": "Uruguay",
+        "wrong": [
+          "Italy",
+          "Brazil",
+          "England"
+        ],
+        "why": "Uruguay also won it, beating Argentina in the final."
+      },
+      {
+        "level": "P",
+        "q": "In which year did England win the men's football World Cup?",
+        "a": "1966",
+        "wrong": [
+          "1970",
+          "1990",
+          "1958"
+        ],
+        "why": "They beat West Germany 4–2 at Wembley; Geoff Hurst scored a hat-trick."
+      },
+      {
+        "level": "P",
+        "q": "Who painted The Scream?",
+        "a": "Edvard Munch",
+        "wrong": [
+          "Gustav Klimt",
+          "Egon Schiele",
+          "Wassily Kandinsky"
+        ],
+        "why": "The Norwegian artist made several versions from 1893."
+      },
+      {
+        "level": "P",
+        "q": "Which family of instruments does the oboe belong to?",
+        "a": "Woodwind",
+        "wrong": [
+          "Brass",
+          "Strings",
+          "Percussion"
+        ],
+        "why": "It uses a double reed; the orchestra tunes to the oboe's A."
+      },
+      {
+        "level": "P",
+        "q": "In golf, what is one stroke under par on a hole?",
+        "a": "Birdie",
+        "wrong": [
+          "Eagle",
+          "Bogey",
+          "Albatross"
+        ],
+        "why": "Eagle is two under, albatross three under, and bogey one over."
+      },
+      {
+        "level": "P",
+        "q": "How long is a marathon?",
+        "a": "26.2 miles",
+        "wrong": [
+          "24 miles",
+          "30 miles",
+          "13.1 miles"
+        ],
+        "why": "42.195 km; 13.1 miles is a half marathon."
+      },
+      {
+        "level": "P",
+        "q": "Who composed the opera The Magic Flute?",
+        "a": "Mozart",
+        "wrong": [
+          "Verdi",
+          "Puccini",
+          "Wagner"
+        ],
+        "why": "It premiered in Vienna in 1791, a few months before Mozart's death at 35."
+      },
+      {
+        "level": "P",
+        "q": "Which art movement did Claude Monet help found?",
+        "a": "Impressionism",
+        "wrong": [
+          "Cubism",
+          "Surrealism",
+          "Baroque"
+        ],
+        "why": "The name came from his painting Impression, Sunrise (1872)."
+      }
+    ]
+  }
+}
