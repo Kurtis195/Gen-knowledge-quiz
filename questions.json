@@ -381,6 +381,226 @@
           "Sulphur"
         ],
         "why": "Organic chemistry is the chemistry of carbon compounds, from methane to DNA."
+      },
+      {
+        "level": "G",
+        "q": "What is photosynthesis?",
+        "a": "How plants make glucose using light",
+        "wrong": [
+          "How plants release energy from glucose",
+          "How plants take in water through their roots",
+          "How plants break down dead material"
+        ],
+        "why": "It happens in chloroplasts: carbon dioxide + water → glucose + oxygen."
+      },
+      {
+        "level": "G",
+        "q": "What is an isotope?",
+        "a": "Atoms of one element with different numbers of neutrons",
+        "wrong": [
+          "Atoms with a different number of protons",
+          "An atom that has lost electrons",
+          "A molecule made of one element"
+        ],
+        "why": "Carbon-12 and carbon-14 are both carbon: same protons, different neutrons."
+      },
+      {
+        "level": "G",
+        "q": "What is an ion?",
+        "a": "An atom or molecule with an electric charge",
+        "wrong": [
+          "An atom with extra neutrons",
+          "A molecule with no overall charge",
+          "A particle smaller than an electron"
+        ],
+        "why": "Losing electrons makes a positive ion; gaining them makes a negative ion."
+      },
+      {
+        "level": "G",
+        "q": "What is osmosis?",
+        "a": "Water diffusing across a partially permeable membrane",
+        "wrong": [
+          "Gas passing from the lungs into the blood",
+          "Particles moving against a concentration gradient",
+          "A cell splitting into two"
+        ],
+        "why": "Water moves from a dilute solution to a more concentrated one, which is why plant cells go firm in water."
+      },
+      {
+        "level": "G",
+        "q": "What is a catalyst?",
+        "a": "A substance that speeds up a reaction without being used up",
+        "wrong": [
+          "A substance that slows a reaction down",
+          "A reactant that is used up first",
+          "A product that forms at the end of a reaction"
+        ],
+        "why": "Enzymes are biological catalysts; car catalytic converters use metals such as platinum."
+      },
+      {
+        "level": "G",
+        "q": "What is an exothermic reaction?",
+        "a": "One that gives out heat to the surroundings",
+        "wrong": [
+          "One that takes in heat from the surroundings",
+          "One that only happens in light",
+          "One that always produces a gas"
+        ],
+        "why": "Burning and neutralisation are exothermic; instant cold packs use endothermic reactions."
+      },
+      {
+        "level": "G",
+        "q": "What is the greenhouse effect?",
+        "a": "Gases in the atmosphere trapping heat",
+        "wrong": [
+          "The hole in the ozone layer",
+          "Plants growing faster in warm weather",
+          "Sunlight reflecting off polar ice"
+        ],
+        "why": "Carbon dioxide, methane and water vapour absorb heat radiated by Earth; without them it would be around −18°C on average."
+      },
+      {
+        "level": "A",
+        "q": "What is entropy?",
+        "a": "A measure of disorder in a system",
+        "wrong": [
+          "The energy stored in chemical bonds",
+          "The rate of a chemical reaction",
+          "The heat needed to warm 1 kg by 1°C"
+        ],
+        "why": "The second law of thermodynamics says the total entropy of an isolated system never decreases."
+      },
+      {
+        "level": "A",
+        "q": "What is a covalent bond?",
+        "a": "A shared pair of electrons between atoms",
+        "wrong": [
+          "Attraction between oppositely charged ions",
+          "A sea of delocalised electrons",
+          "A weak attraction between separate molecules"
+        ],
+        "why": "Covalent bonds hold water and methane together; ionic bonds hold sodium chloride."
+      },
+      {
+        "level": "A",
+        "q": "What is a buffer solution?",
+        "a": "A solution that resists changes in pH",
+        "wrong": [
+          "A solution that is always pH 7",
+          "A strong acid diluted with water",
+          "A solution that conducts electricity"
+        ],
+        "why": "Blood is buffered to stay at about pH 7.4."
+      },
+      {
+        "level": "A",
+        "q": "What is the photoelectric effect?",
+        "a": "Light knocking electrons off a metal surface",
+        "wrong": [
+          "Light bending around an obstacle",
+          "Metals glowing when they get hot",
+          "Electricity making a gas glow"
+        ],
+        "why": "Einstein explained it with light arriving in packets (photons), which won him the 1921 Nobel Prize in Physics."
+      },
+      {
+        "level": "A",
+        "q": "What is mitosis?",
+        "a": "Cell division making two identical cells",
+        "wrong": [
+          "Cell division making four sex cells",
+          "The planned death of a cell",
+          "Copying DNA without dividing"
+        ],
+        "why": "Mitosis is for growth and repair; meiosis makes sex cells with half the chromosomes."
+      },
+      {
+        "level": "A",
+        "q": "What is an alkane?",
+        "a": "A hydrocarbon with only single bonds",
+        "wrong": [
+          "A hydrocarbon with a C=C double bond",
+          "A compound containing an OH group",
+          "A ring of six carbon atoms"
+        ],
+        "why": "Methane, ethane and propane follow the general formula CₙH₂ₙ₊₂."
+      },
+      {
+        "level": "P",
+        "q": "What is a light year?",
+        "a": "The distance light travels in a year",
+        "wrong": [
+          "The time sunlight takes to reach Earth",
+          "A year on a planet with no moons",
+          "A unit for measuring brightness"
+        ],
+        "why": "About 9.46 trillion km: it measures distance, not time."
+      },
+      {
+        "level": "P",
+        "q": "What is the Big Bang?",
+        "a": "The universe expanding from a hot, dense state",
+        "wrong": [
+          "An exploding star in our galaxy",
+          "The collision that formed the Moon",
+          "The asteroid that wiped out the dinosaurs"
+        ],
+        "why": "The best-supported theory puts it about 13.8 billion years ago."
+      },
+      {
+        "level": "P",
+        "q": "What is a black hole?",
+        "a": "A region where gravity stops even light escaping",
+        "wrong": [
+          "A planet that has burned out",
+          "A gap in the ozone layer",
+          "The empty space between galaxies"
+        ],
+        "why": "Many form when very massive stars collapse; one called Sagittarius A* sits at the centre of the Milky Way."
+      },
+      {
+        "level": "P",
+        "q": "What is dry ice?",
+        "a": "Solid carbon dioxide",
+        "wrong": [
+          "Frozen nitrogen",
+          "Ice made without water",
+          "Frozen helium"
+        ],
+        "why": "It turns straight to gas at about −78.5°C, which makes stage fog."
+      },
+      {
+        "level": "P",
+        "q": "What is a supernova?",
+        "a": "The explosion of a massive star",
+        "wrong": [
+          "The birth of a new star",
+          "A very bright comet",
+          "Two galaxies merging"
+        ],
+        "why": "One can briefly outshine its whole galaxy, and supernovae forged many heavy elements."
+      },
+      {
+        "level": "P",
+        "q": "What is the Higgs boson?",
+        "a": "The particle linked to how others get mass",
+        "wrong": [
+          "The particle that carries light",
+          "The smallest possible atom",
+          "The particle that makes up dark matter"
+        ],
+        "why": "It was found at CERN's Large Hadron Collider in 2012."
+      },
+      {
+        "level": "P",
+        "q": "What is a nebula?",
+        "a": "A cloud of gas and dust in space",
+        "wrong": [
+          "A small galaxy",
+          "A dying comet",
+          "A ring around a planet"
+        ],
+        "why": "Stars are born in nebulae; the Orion Nebula is visible to the naked eye."
       }
     ],
     "his": [
@@ -1164,6 +1384,226 @@
           "The collapse of a New York skyscraper in 1931"
         ],
         "why": "Mass unemployment followed worldwide, which helped extremist parties such as the Nazis gain support."
+      },
+      {
+        "level": "G",
+        "q": "What was the Armistice of 1918?",
+        "a": "The ceasefire that ended the fighting in WW1",
+        "wrong": [
+          "The treaty that started the Second World War",
+          "Germany's surrender in 1945",
+          "The Christmas truce of 1914"
+        ],
+        "why": "It was signed in a railway carriage near Compiègne; the guns fell silent at 11am on 11 November."
+      },
+      {
+        "level": "P",
+        "q": "What was Apollo 11?",
+        "a": "The mission that first landed people on the Moon",
+        "wrong": [
+          "The first satellite put into orbit",
+          "The first space station",
+          "The Soviet mission that put the first man in space"
+        ],
+        "why": "Armstrong and Aldrin walked on the Moon while Michael Collins orbited above in 1969."
+      },
+      {
+        "level": "A",
+        "q": "What did the 1918 Representation of the People Act do?",
+        "a": "Gave votes to all men over 21 and some women over 30",
+        "wrong": [
+          "Gave all women the vote at 21",
+          "Introduced the secret ballot",
+          "Abolished the House of Lords' veto"
+        ],
+        "why": "Women won the vote on equal terms with men ten years later, in 1928."
+      },
+      {
+        "level": "G",
+        "q": "Who was Aneurin Bevan?",
+        "a": "The Minister of Health who founded the NHS",
+        "wrong": [
+          "The first Labour Prime Minister",
+          "A leader of the Jarrow March",
+          "The founder of the Labour Party"
+        ],
+        "why": "A Welsh miner's son from Tredegar, he launched the NHS in July 1948."
+      },
+      {
+        "level": "A",
+        "q": "What was the Enabling Act of 1933?",
+        "a": "The law that let Hitler rule by decree",
+        "wrong": [
+          "The Nazi laws stripping Jews of citizenship",
+          "Hitler's pact with Stalin",
+          "The law that set up the Gestapo"
+        ],
+        "why": "It let the cabinet make laws without the Reichstag, ending German democracy."
+      },
+      {
+        "level": "G",
+        "q": "What was the welfare state?",
+        "a": "Government support for people from cradle to grave",
+        "wrong": [
+          "A Victorian system of workhouses",
+          "A tax on the wealthy to fund the war",
+          "A plan to rebuild bombed cities"
+        ],
+        "why": "Built after 1945 on the Beveridge Report, which named five \"giant evils\" to defeat."
+      },
+      {
+        "level": "G",
+        "q": "What was the Atlantic slave trade?",
+        "a": "Shipping enslaved Africans to the Americas",
+        "wrong": [
+          "Trading British goods for spices in Asia",
+          "Transporting convicts to Australia",
+          "Shipping wool from England to Europe"
+        ],
+        "why": "Britain abolished the trade in 1807 and slavery in most of its colonies in 1833."
+      },
+      {
+        "level": "G",
+        "q": "What was rationing in wartime Britain?",
+        "a": "Limiting how much food and goods people could buy",
+        "wrong": [
+          "A tax on luxury goods",
+          "Moving children to the countryside",
+          "A national lottery to fund the war"
+        ],
+        "why": "It began in 1940 and only fully ended in 1954."
+      },
+      {
+        "level": "G",
+        "q": "What was evacuation in the Second World War?",
+        "a": "Moving children from cities to the countryside",
+        "wrong": [
+          "Rescuing troops from Dunkirk",
+          "Sending soldiers home after the war",
+          "Moving factories underground"
+        ],
+        "why": "Around 1.5 million people were moved in the first days of September 1939."
+      },
+      {
+        "level": "G",
+        "q": "What was the Dunkirk evacuation?",
+        "a": "Rescuing Allied troops from France by sea",
+        "wrong": [
+          "The D-Day landings in Normandy",
+          "Evacuating London's children in 1939",
+          "The Royal Navy's sinking of the Bismarck"
+        ],
+        "why": "In 1940 over 338,000 troops were brought home, many by civilian \"little ships\"."
+      },
+      {
+        "level": "A",
+        "q": "What is the Bayeux Tapestry?",
+        "a": "An embroidery showing the Norman Conquest",
+        "wrong": [
+          "A French peace treaty with England",
+          "A medieval map of England",
+          "A Viking saga written on cloth"
+        ],
+        "why": "It's about 70 metres long, and it's actually embroidered rather than woven."
+      },
+      {
+        "level": "A",
+        "q": "What was feudalism?",
+        "a": "A system trading land for loyalty and service",
+        "wrong": [
+          "A medieval trade union of craftsmen",
+          "A tax on salt and grain",
+          "The Church's system of courts"
+        ],
+        "why": "The king granted land to lords, who owed him knights; peasants worked the land."
+      },
+      {
+        "level": "A",
+        "q": "What was the Renaissance?",
+        "a": "A revival of classical art and learning",
+        "wrong": [
+          "A religious war in Europe",
+          "A plague in 14th-century Italy",
+          "A revolution in France"
+        ],
+        "why": "It began in 14th-century Italy; Leonardo and Michelangelo are its best-known artists."
+      },
+      {
+        "level": "A",
+        "q": "What did the Acts of Union 1707 create?",
+        "a": "The Kingdom of Great Britain",
+        "wrong": [
+          "The United Kingdom of Great Britain and Ireland",
+          "The Commonwealth",
+          "The Scottish Parliament"
+        ],
+        "why": "They joined England and Scotland under one parliament; Ireland joined in 1801."
+      },
+      {
+        "level": "P",
+        "q": "What was the Iron Curtain?",
+        "a": "The divide between Communist Eastern Europe and the West",
+        "wrong": [
+          "A Soviet missile defence system",
+          "A wall built around Moscow",
+          "Britain's sea defences in the Second World War"
+        ],
+        "why": "Churchill popularised the phrase in a 1946 speech in Fulton, Missouri."
+      },
+      {
+        "level": "P",
+        "q": "What is Stonehenge?",
+        "a": "A prehistoric stone circle in Wiltshire",
+        "wrong": [
+          "A Roman fort in Somerset",
+          "A Saxon church in Kent",
+          "A Norman castle in Dorset"
+        ],
+        "why": "Built in stages from about 3000 BC; it lines up with the midsummer sunrise."
+      },
+      {
+        "level": "P",
+        "q": "What was the Mayflower?",
+        "a": "The ship that took the Pilgrims to America",
+        "wrong": [
+          "The ship Drake sailed around the world",
+          "Henry VIII's flagship",
+          "Nelson's ship at Trafalgar"
+        ],
+        "why": "It sailed from Plymouth in 1620; Drake's ship was the Golden Hind."
+      },
+      {
+        "level": "P",
+        "q": "Who was Boudica?",
+        "a": "A queen who led a revolt against the Romans",
+        "wrong": [
+          "A Saxon queen who fought the Vikings",
+          "King Arthur's wife",
+          "A Tudor princess"
+        ],
+        "why": "Queen of the Iceni, her rebels burned Londinium around AD 60–61."
+      },
+      {
+        "level": "P",
+        "q": "What was the Space Race?",
+        "a": "The US–Soviet race to lead in space",
+        "wrong": [
+          "A 1960s round-the-world yacht race",
+          "A race to build the first jet airliner",
+          "The race to split the atom"
+        ],
+        "why": "The USSR launched Sputnik and the first man in space; the US was first to the Moon."
+      },
+      {
+        "level": "P",
+        "q": "What was the Mary Rose?",
+        "a": "Henry VIII's warship that sank in 1545",
+        "wrong": [
+          "The ship that brought the Pilgrims to America",
+          "Elizabeth I's royal yacht",
+          "A Victorian passenger liner"
+        ],
+        "why": "It was raised from the Solent in 1982 and is on show in Portsmouth."
       }
     ],
     "geo": [
@@ -1496,6 +1936,226 @@
           "Montana"
         ],
         "why": "Alaska is more than twice the size of Texas."
+      },
+      {
+        "level": "G",
+        "q": "What is erosion?",
+        "a": "Land being worn away by water, wind or ice",
+        "wrong": [
+          "Rock breaking down where it lies",
+          "Material being dropped by a river",
+          "Land rising after ice melts"
+        ],
+        "why": "Weathering breaks rock down in place; erosion carries it away."
+      },
+      {
+        "level": "G",
+        "q": "What is a delta?",
+        "a": "Land built up where a river deposits sediment at its mouth",
+        "wrong": [
+          "The source of a river",
+          "A waterfall on a river's upper course",
+          "A bend in a river"
+        ],
+        "why": "The Nile's triangle-shaped delta gave the name, after the Greek letter Δ."
+      },
+      {
+        "level": "G",
+        "q": "What is a tsunami?",
+        "a": "Huge waves usually caused by an undersea earthquake",
+        "wrong": [
+          "A spinning storm over warm seas",
+          "A storm surge caused by high winds",
+          "An unusually high spring tide"
+        ],
+        "why": "At sea it may be under a metre high, then it rises steeply near the shore."
+      },
+      {
+        "level": "G",
+        "q": "What is a watershed?",
+        "a": "High ground separating two river basins",
+        "wrong": [
+          "A dam that stores drinking water",
+          "The point where a river meets the sea",
+          "An area that often floods"
+        ],
+        "why": "Rain falling on either side of it ends up in different rivers."
+      },
+      {
+        "level": "G",
+        "q": "What is urbanisation?",
+        "a": "A growing share of people living in towns and cities",
+        "wrong": [
+          "Building new towns in the countryside",
+          "People moving from cities to villages",
+          "Turning farmland into nature reserves"
+        ],
+        "why": "More than half the world's people now live in urban areas."
+      },
+      {
+        "level": "G",
+        "q": "What is a biome?",
+        "a": "A large region with its own climate, plants and animals",
+        "wrong": [
+          "A single habitat such as a pond",
+          "A layer of the atmosphere",
+          "A type of rock formation"
+        ],
+        "why": "Tropical rainforest, desert and tundra are all biomes."
+      },
+      {
+        "level": "G",
+        "q": "What is longshore drift?",
+        "a": "Waves moving sediment along a coast",
+        "wrong": [
+          "Rivers carrying sand out to sea",
+          "Tides wearing away a cliff",
+          "Wind blowing sand inland"
+        ],
+        "why": "Waves push material up the beach at an angle and drag it straight back; groynes are built to trap it."
+      },
+      {
+        "level": "A",
+        "q": "What is the Gini coefficient?",
+        "a": "A measure of income inequality",
+        "wrong": [
+          "A measure of population density",
+          "A way to rate earthquakes",
+          "A measure of a country's debt"
+        ],
+        "why": "0 means perfect equality and 1 means one person has all the income."
+      },
+      {
+        "level": "A",
+        "q": "What is isostatic rebound?",
+        "a": "Land rising after the weight of ice is removed",
+        "wrong": [
+          "Sea levels rising as ice melts",
+          "Plates moving apart at a ridge",
+          "A river cutting down into its valley"
+        ],
+        "why": "Scotland is still rising since the last ice age, while parts of southern England are slowly sinking."
+      },
+      {
+        "level": "A",
+        "q": "What is the demographic transition model?",
+        "a": "How birth and death rates change as a country develops",
+        "wrong": [
+          "How people migrate between cities",
+          "How land use changes from city to countryside",
+          "How a population ages after a war"
+        ],
+        "why": "Death rates usually fall before birth rates, so populations grow fastest in the middle stages."
+      },
+      {
+        "level": "A",
+        "q": "What is a subduction zone?",
+        "a": "Where one tectonic plate sinks beneath another",
+        "wrong": [
+          "Where two plates slide past each other",
+          "Where new crust forms at a ridge",
+          "The hot centre of the Earth"
+        ],
+        "why": "Dense oceanic crust sinks under continental crust, creating volcanoes and deep trenches such as the Mariana Trench."
+      },
+      {
+        "level": "A",
+        "q": "What is permafrost?",
+        "a": "Ground that stays frozen for at least two years",
+        "wrong": [
+          "Ice that covers the sea in winter",
+          "Snow that never melts on mountain tops",
+          "Frost that forms every night in winter"
+        ],
+        "why": "As it thaws it releases stored carbon dioxide and methane."
+      },
+      {
+        "level": "A",
+        "q": "What is globalisation?",
+        "a": "The world's economies and cultures becoming more connected",
+        "wrong": [
+          "A country leaving international trade deals",
+          "Governments taking over private companies",
+          "The spread of a single world currency"
+        ],
+        "why": "Cheaper transport, the internet and multinational companies all drive it."
+      },
+      {
+        "level": "A",
+        "q": "What is a rain shadow?",
+        "a": "A dry area on the sheltered side of mountains",
+        "wrong": [
+          "The darkness under a thick rain cloud",
+          "An area that only gets rain at night",
+          "The wet side of a mountain range"
+        ],
+        "why": "Air drops its rain rising over high ground, which helps make eastern Britain drier than the west."
+      },
+      {
+        "level": "P",
+        "q": "What is the Ring of Fire?",
+        "a": "A belt of volcanoes and earthquakes around the Pacific",
+        "wrong": [
+          "A line of desert across Africa",
+          "The hottest zone on Earth's surface",
+          "A chain of volcanoes in the Atlantic"
+        ],
+        "why": "Most of the world's active volcanoes sit along it."
+      },
+      {
+        "level": "P",
+        "q": "What is a fjord?",
+        "a": "A long, deep sea inlet carved by a glacier",
+        "wrong": [
+          "A frozen waterfall",
+          "A flat-topped mountain",
+          "A shallow coastal lagoon"
+        ],
+        "why": "Norway is famous for them; they're deep valleys flooded by the sea."
+      },
+      {
+        "level": "P",
+        "q": "What is the Great Barrier Reef?",
+        "a": "The world's largest coral reef system",
+        "wrong": [
+          "A sandbank off the Netherlands",
+          "A mountain range under the Atlantic",
+          "A sea wall protecting Florida"
+        ],
+        "why": "It stretches more than 2,300 km off the coast of Queensland, Australia."
+      },
+      {
+        "level": "P",
+        "q": "What is the Gulf Stream?",
+        "a": "A warm Atlantic current that keeps Britain mild",
+        "wrong": [
+          "A cold current off South America",
+          "A trade wind over the Caribbean",
+          "A river that flows into the Gulf of Mexico"
+        ],
+        "why": "It carries warm water from the Gulf of Mexico across the Atlantic."
+      },
+      {
+        "level": "P",
+        "q": "What is a monsoon?",
+        "a": "A seasonal wind shift that brings heavy rain",
+        "wrong": [
+          "A tropical storm over the Pacific",
+          "A dust storm in the desert",
+          "A cold wind from the Arctic"
+        ],
+        "why": "South Asia's summer monsoon brings most of the region's yearly rain."
+      },
+      {
+        "level": "P",
+        "q": "What are the doldrums?",
+        "a": "Calm areas of ocean near the Equator",
+        "wrong": [
+          "Strong winds around Antarctica",
+          "Shallow seas around islands",
+          "Cold currents in the North Sea"
+        ],
+        "why": "Sailing ships could be stuck there for weeks, which is why \"in the doldrums\" means stuck and low."
       }
     ],
     "lit": [
@@ -1828,6 +2488,226 @@
           "The British Empire"
         ],
         "why": "Napoleon the pig represents Stalin and Snowball represents Trotsky."
+      },
+      {
+        "level": "G",
+        "q": "What is alliteration?",
+        "a": "Repeating the same starting sound in nearby words",
+        "wrong": [
+          "Words that imitate sounds",
+          "Deliberate exaggeration",
+          "Comparing using \"like\" or \"as\""
+        ],
+        "why": "\"Peter Piper picked a peck of pickled peppers\" is alliteration."
+      },
+      {
+        "level": "G",
+        "q": "What is a stanza?",
+        "a": "A group of lines forming a section of a poem",
+        "wrong": [
+          "A single line of a poem",
+          "The rhyme scheme of a poem",
+          "The title of a poem"
+        ],
+        "why": "Like a paragraph in prose; a four-line stanza is a quatrain."
+      },
+      {
+        "level": "G",
+        "q": "What is a soliloquy?",
+        "a": "A character speaking their thoughts alone on stage",
+        "wrong": [
+          "A quick remark to the audience that others can't hear",
+          "A conversation between two characters",
+          "The opening speech of a play"
+        ],
+        "why": "Hamlet's \"To be, or not to be\" is the most famous soliloquy."
+      },
+      {
+        "level": "G",
+        "q": "What is a protagonist?",
+        "a": "The main character of a story",
+        "wrong": [
+          "The villain of a story",
+          "The narrator of a story",
+          "The author of a story"
+        ],
+        "why": "The character who opposes them is the antagonist."
+      },
+      {
+        "level": "G",
+        "q": "What is hyperbole?",
+        "a": "Deliberate exaggeration for effect",
+        "wrong": [
+          "A word that imitates a sound",
+          "Giving human traits to objects",
+          "A mild word in place of a harsh one"
+        ],
+        "why": "\"I've told you a million times\" is hyperbole."
+      },
+      {
+        "level": "G",
+        "q": "What is pathetic fallacy?",
+        "a": "Weather or nature reflecting a mood",
+        "wrong": [
+          "A character's fatal flaw",
+          "A false argument in a speech",
+          "Giving animals human speech"
+        ],
+        "why": "Storms in Macbeth mirror the chaos of murder; the critic John Ruskin coined the term."
+      },
+      {
+        "level": "G",
+        "q": "What is enjambment?",
+        "a": "A sentence running over the end of a line of poetry",
+        "wrong": [
+          "A pause in the middle of a line",
+          "Repeating a line as a chorus",
+          "Two lines that rhyme in a row"
+        ],
+        "why": "It pulls the reader on to the next line; a pause mid-line is a caesura."
+      },
+      {
+        "level": "A",
+        "q": "What is hamartia?",
+        "a": "A tragic hero's fatal flaw or error",
+        "wrong": [
+          "The climax of a tragedy",
+          "The audience's release of emotion",
+          "A chorus that comments on the action"
+        ],
+        "why": "Aristotle's term; Macbeth's ambition is the classic example. The audience's release is catharsis."
+      },
+      {
+        "level": "A",
+        "q": "What is free verse?",
+        "a": "Poetry without regular rhyme or metre",
+        "wrong": [
+          "Poetry written in iambic pentameter",
+          "Poetry anyone may copy",
+          "A poem with a set rhyme scheme"
+        ],
+        "why": "Walt Whitman made it famous; it follows the rhythms of speech."
+      },
+      {
+        "level": "A",
+        "q": "What is an epistolary novel?",
+        "a": "A novel told through letters or documents",
+        "wrong": [
+          "A novel set during a war",
+          "A novel written in verse",
+          "A novel with several narrators"
+        ],
+        "why": "Dracula is told through letters, diaries and newspaper cuttings."
+      },
+      {
+        "level": "A",
+        "q": "What is a Bildungsroman?",
+        "a": "A novel about a character growing up",
+        "wrong": [
+          "A novel about a long journey",
+          "A novel set in a school",
+          "A novel told backwards"
+        ],
+        "why": "German for \"novel of education\"; Great Expectations and Jane Eyre are examples."
+      },
+      {
+        "level": "A",
+        "q": "What is Gothic fiction?",
+        "a": "Fiction of horror, gloom and the supernatural",
+        "wrong": [
+          "Fiction set in ancient Rome",
+          "Comic fiction about country life",
+          "Fiction about knights and chivalry"
+        ],
+        "why": "Horace Walpole's The Castle of Otranto (1764) started it; Frankenstein and Dracula followed."
+      },
+      {
+        "level": "A",
+        "q": "What is the volta in a sonnet?",
+        "a": "The turn in its argument or mood",
+        "wrong": [
+          "Its final rhyming couplet",
+          "Its opening line",
+          "Its strict ten-syllable rhythm"
+        ],
+        "why": "In a Petrarchan sonnet it comes after the eighth line."
+      },
+      {
+        "level": "P",
+        "q": "What is a haiku?",
+        "a": "A three-line poem of 5, 7 and 5 syllables",
+        "wrong": [
+          "A five-line comic poem",
+          "A fourteen-line love poem",
+          "A song sung in Japanese theatre"
+        ],
+        "why": "The form comes from Japan; Matsuo Bashō is its most famous master."
+      },
+      {
+        "level": "P",
+        "q": "What is a limerick?",
+        "a": "A five-line comic poem rhyming AABBA",
+        "wrong": [
+          "A three-line poem from Japan",
+          "A sad poem for someone who has died",
+          "A long story told in verse"
+        ],
+        "why": "Edward Lear made them popular in his Book of Nonsense."
+      },
+      {
+        "level": "P",
+        "q": "What is a pseudonym?",
+        "a": "A false name used by an author",
+        "wrong": [
+          "A word with the same meaning as another",
+          "A book written by a ghostwriter",
+          "A short summary of a book"
+        ],
+        "why": "George Orwell's real name was Eric Blair."
+      },
+      {
+        "level": "P",
+        "q": "What is a spoonerism?",
+        "a": "Swapping the first sounds of two words",
+        "wrong": [
+          "Using a long word wrongly",
+          "A word that reads the same backwards",
+          "A sentence using every letter"
+        ],
+        "why": "\"You have hissed all my mystery lectures\"; it's named after William Spooner of Oxford."
+      },
+      {
+        "level": "P",
+        "q": "What is the Booker Prize?",
+        "a": "A major literary prize for fiction in English",
+        "wrong": [
+          "An award for the best-selling book",
+          "A prize for children's picture books",
+          "An award for poetry in translation"
+        ],
+        "why": "It has been awarded every year since 1969."
+      },
+      {
+        "level": "P",
+        "q": "What is a malapropism?",
+        "a": "Using a wrong word that sounds like the right one",
+        "wrong": [
+          "Swapping the first sounds of two words",
+          "A deliberately mild expression",
+          "A word made from initials"
+        ],
+        "why": "It's named after Mrs Malaprop in Sheridan's play The Rivals."
+      },
+      {
+        "level": "P",
+        "q": "What is an anagram?",
+        "a": "A word made by rearranging another's letters",
+        "wrong": [
+          "A word that reads the same backwards",
+          "A word that sounds like another",
+          "A word made from initials"
+        ],
+        "why": "\"Listen\" is an anagram of \"silent\"."
       }
     ],
     "mth": [
@@ -2016,7 +2896,7 @@
           "£15,000",
           "£12,750"
         ],
-        "why": "You pay no income tax on the first £12,570; it has been frozen since 2021 and shrinks for incomes above £100,000."
+        "why": "You pay no income tax on the first £12,570. It has been frozen since 2021 and is set to stay there until April 2031; it shrinks for incomes above £100,000."
       },
       {
         "level": "P",
@@ -2160,6 +3040,226 @@
           "72 years"
         ],
         "why": "Divide 72 by the interest rate: a quick way to see how compounding adds up."
+      },
+      {
+        "level": "G",
+        "q": "What is a prime number?",
+        "a": "A number with exactly two factors: 1 and itself",
+        "wrong": [
+          "Any odd number",
+          "A number that divides by 10",
+          "A number with a square root"
+        ],
+        "why": "2 is the only even prime, and 1 isn't prime because it has only one factor."
+      },
+      {
+        "level": "G",
+        "q": "What is the median?",
+        "a": "The middle value when the data is in order",
+        "wrong": [
+          "The most common value",
+          "The total divided by how many there are",
+          "The gap between highest and lowest"
+        ],
+        "why": "For an even number of values, take the mean of the middle two."
+      },
+      {
+        "level": "G",
+        "q": "What is the range of a set of data?",
+        "a": "The difference between the highest and lowest values",
+        "wrong": [
+          "The middle value",
+          "The most common value",
+          "The average of all the values"
+        ],
+        "why": "It shows how spread out the data is."
+      },
+      {
+        "level": "G",
+        "q": "What is an integer?",
+        "a": "A whole number: positive, negative or zero",
+        "wrong": [
+          "Any number with a decimal point",
+          "A number between 0 and 1",
+          "Only positive whole numbers"
+        ],
+        "why": "−3, 0 and 12 are integers; 2.5 isn't."
+      },
+      {
+        "level": "G",
+        "q": "What is a reciprocal?",
+        "a": "1 divided by the number",
+        "wrong": [
+          "The number squared",
+          "The number multiplied by −1",
+          "Half the number"
+        ],
+        "why": "The reciprocal of 4 is ¼; a number times its reciprocal is 1."
+      },
+      {
+        "level": "G",
+        "q": "What is gross pay?",
+        "a": "Pay before tax and other deductions",
+        "wrong": [
+          "Pay after tax",
+          "Overtime pay only",
+          "Pay including your pension"
+        ],
+        "why": "Net pay, or take-home pay, is what's left after deductions."
+      },
+      {
+        "level": "G",
+        "q": "What is a mortgage?",
+        "a": "A loan secured against a property",
+        "wrong": [
+          "A savings account for a house deposit",
+          "An insurance policy for a home",
+          "The rent paid to a landlord"
+        ],
+        "why": "If repayments aren't made, the lender can repossess the home."
+      },
+      {
+        "level": "A",
+        "q": "What is an asymptote?",
+        "a": "A line a curve approaches but never meets",
+        "wrong": [
+          "The highest point on a curve",
+          "Where a curve crosses the x-axis",
+          "The gradient of a straight line"
+        ],
+        "why": "The curve y = 1/x gets ever closer to both axes without touching them."
+      },
+      {
+        "level": "A",
+        "q": "What is a vector?",
+        "a": "A quantity with size and direction",
+        "wrong": [
+          "A quantity with size only",
+          "A type of prime number",
+          "A straight line through the origin"
+        ],
+        "why": "Velocity is a vector; speed, which has no direction, is a scalar."
+      },
+      {
+        "level": "A",
+        "q": "What is standard deviation?",
+        "a": "How spread out data is around the mean",
+        "wrong": [
+          "The middle value of the data",
+          "The most common value",
+          "The difference between the two biggest values"
+        ],
+        "why": "A small standard deviation means values sit close to the mean."
+      },
+      {
+        "level": "A",
+        "q": "What is an irrational number?",
+        "a": "A number that can't be written as a fraction",
+        "wrong": [
+          "A negative number",
+          "A number with no square root",
+          "A very large number"
+        ],
+        "why": "π and √2 are irrational: their decimals never end or repeat."
+      },
+      {
+        "level": "A",
+        "q": "What is a bond?",
+        "a": "A loan to a government or company that pays interest",
+        "wrong": [
+          "A share in a company's profits",
+          "A type of savings account",
+          "A bank's promise to repay deposits"
+        ],
+        "why": "UK government bonds are called gilts."
+      },
+      {
+        "level": "A",
+        "q": "What does integration find?",
+        "a": "The area under a curve",
+        "wrong": [
+          "The gradient of a curve",
+          "Where a curve turns",
+          "The roots of an equation"
+        ],
+        "why": "It's the reverse of differentiation."
+      },
+      {
+        "level": "P",
+        "q": "What is an ISA?",
+        "a": "A savings account where interest and gains are tax-free",
+        "wrong": [
+          "A loan for buying a house",
+          "A type of state pension",
+          "A tax on savings interest"
+        ],
+        "why": "The overall allowance is £20,000 a tax year across all your ISAs."
+      },
+      {
+        "level": "P",
+        "q": "What is a googol?",
+        "a": "1 followed by 100 zeros",
+        "wrong": [
+          "A million millions",
+          "The largest prime number",
+          "An infinitely large number"
+        ],
+        "why": "Google's name came from a misspelling of it."
+      },
+      {
+        "level": "P",
+        "q": "What is the FTSE 100?",
+        "a": "An index of the 100 largest companies on the London Stock Exchange",
+        "wrong": [
+          "A list of the UK's 100 richest people",
+          "The 100 biggest employers in Britain",
+          "A government savings scheme"
+        ],
+        "why": "It's ranked by company value and often called \"the Footsie\"."
+      },
+      {
+        "level": "P",
+        "q": "What is National Insurance?",
+        "a": "A tax on earnings that funds the State Pension and benefits",
+        "wrong": [
+          "A tax on homes paid to the council",
+          "Insurance for your car",
+          "A tax on savings interest"
+        ],
+        "why": "Your National Insurance record decides how much State Pension you get."
+      },
+      {
+        "level": "P",
+        "q": "What is an overdraft?",
+        "a": "Borrowing by taking your bank balance below zero",
+        "wrong": [
+          "A charge for paying in cheques",
+          "A savings account with no access",
+          "A type of credit card"
+        ],
+        "why": "An arranged overdraft is agreed with the bank, but it usually charges interest."
+      },
+      {
+        "level": "P",
+        "q": "What is a dividend?",
+        "a": "A share of a company's profit paid to shareholders",
+        "wrong": [
+          "Interest on a bank loan",
+          "A tax on company profits",
+          "A bonus paid to employees"
+        ],
+        "why": "Companies don't have to pay them, and can cut them when profits fall."
+      },
+      {
+        "level": "P",
+        "q": "What is the Fibonacci sequence?",
+        "a": "Each number is the sum of the two before",
+        "wrong": [
+          "Each number doubles the one before",
+          "A list of prime numbers",
+          "The square numbers in order"
+        ],
+        "why": "1, 1, 2, 3, 5, 8, 13…; it turns up in flower petals and pine cones."
       }
     ],
     "bod": [
@@ -2492,6 +3592,226 @@
           "Squeezes the lungs"
         ],
         "why": "More chest space lowers the pressure, so air rushes in."
+      },
+      {
+        "level": "G",
+        "q": "What is homeostasis?",
+        "a": "Keeping conditions inside the body stable",
+        "wrong": [
+          "The body fighting an infection",
+          "Cells dividing to repair damage",
+          "Muscles growing after exercise"
+        ],
+        "why": "Body temperature, blood sugar and water levels are all kept in balance."
+      },
+      {
+        "level": "G",
+        "q": "What is a hormone?",
+        "a": "A chemical messenger carried in the blood",
+        "wrong": [
+          "A type of white blood cell",
+          "A nerve that carries signals",
+          "An enzyme that digests food"
+        ],
+        "why": "Insulin and adrenaline are hormones, made by glands such as the pancreas and adrenal glands."
+      },
+      {
+        "level": "G",
+        "q": "What do platelets do?",
+        "a": "Help blood to clot",
+        "wrong": [
+          "Carry oxygen around the body",
+          "Fight infections",
+          "Carry hormones"
+        ],
+        "why": "They're tiny cell fragments that plug cuts; red cells carry oxygen."
+      },
+      {
+        "level": "G",
+        "q": "What is cholesterol?",
+        "a": "A fatty substance carried in the blood",
+        "wrong": [
+          "A type of sugar in fruit",
+          "A vitamin made in sunlight",
+          "A protein in muscle"
+        ],
+        "why": "Too much LDL (\"bad\") cholesterol raises the risk of heart disease."
+      },
+      {
+        "level": "G",
+        "q": "What is BMI?",
+        "a": "A measure of weight for height",
+        "wrong": [
+          "A measure of body fat in the blood",
+          "A measure of blood pressure",
+          "A measure of fitness"
+        ],
+        "why": "Weight in kg divided by height in metres squared; 18.5 to 24.9 is the healthy range for most adults."
+      },
+      {
+        "level": "G",
+        "q": "What are ligaments?",
+        "a": "Tissue that joins bone to bone",
+        "wrong": [
+          "Tissue that joins muscle to bone",
+          "The cartilage inside joints",
+          "The bones of the wrist"
+        ],
+        "why": "Tendons join muscle to bone."
+      },
+      {
+        "level": "G",
+        "q": "What is a pathogen?",
+        "a": "A microorganism that causes disease",
+        "wrong": [
+          "A cell that fights infection",
+          "A medicine that kills bacteria",
+          "A harmless gut bacterium"
+        ],
+        "why": "Bacteria, viruses, fungi and protists can all be pathogens."
+      },
+      {
+        "level": "A",
+        "q": "What is the placebo effect?",
+        "a": "Improvement from a treatment with no active ingredient",
+        "wrong": [
+          "A side effect of a strong medicine",
+          "The body getting used to a drug",
+          "A drug working faster than expected"
+        ],
+        "why": "It's why trials compare new drugs against a dummy treatment."
+      },
+      {
+        "level": "A",
+        "q": "What is the cerebellum?",
+        "a": "The brain area that coordinates movement and balance",
+        "wrong": [
+          "The brain area that controls breathing",
+          "The part that stores long-term memory",
+          "The outer layer used for thinking"
+        ],
+        "why": "It sits at the back of the brain, below the cerebrum."
+      },
+      {
+        "level": "A",
+        "q": "What is herd immunity?",
+        "a": "Protection for others when most people are immune",
+        "wrong": [
+          "Immunity passed from mother to baby",
+          "Immunity gained from one infection",
+          "A vaccine given to farm animals"
+        ],
+        "why": "When enough people are immune, a disease can't spread easily, protecting those who can't be vaccinated."
+      },
+      {
+        "level": "A",
+        "q": "What is an antigen?",
+        "a": "A molecule that triggers an immune response",
+        "wrong": [
+          "A protein that kills bacteria",
+          "A type of white blood cell",
+          "A medicine that reduces fever"
+        ],
+        "why": "Antibodies recognise and lock on to specific antigens."
+      },
+      {
+        "level": "A",
+        "q": "What is a stem cell?",
+        "a": "A cell that can become many types of cell",
+        "wrong": [
+          "A cell found only in plants",
+          "A cell with no nucleus",
+          "A cell that fights infection"
+        ],
+        "why": "They're found in embryos and in bone marrow."
+      },
+      {
+        "level": "A",
+        "q": "What is sepsis?",
+        "a": "The body's extreme response to infection, harming organs",
+        "wrong": [
+          "An allergy to antibiotics",
+          "A type of food poisoning",
+          "A virus spread by insects"
+        ],
+        "why": "It's a medical emergency; the NHS lists warning signs, such as confused speech or very fast breathing, that mean calling 999."
+      },
+      {
+        "level": "P",
+        "q": "What is a defibrillator?",
+        "a": "A device that shocks the heart back into rhythm",
+        "wrong": [
+          "A machine that helps you breathe",
+          "A device that measures blood pressure",
+          "A pump that delivers insulin"
+        ],
+        "why": "Public defibrillators (AEDs) talk you through each step, so anyone can use one."
+      },
+      {
+        "level": "P",
+        "q": "What is the appendix?",
+        "a": "A small pouch attached to the large intestine",
+        "wrong": [
+          "A gland in the neck",
+          "Part of the liver",
+          "A muscle in the stomach"
+        ],
+        "why": "Appendicitis needs urgent treatment, usually removal."
+      },
+      {
+        "level": "P",
+        "q": "What is the Achilles tendon?",
+        "a": "The tendon joining the calf muscle to the heel",
+        "wrong": [
+          "A nerve in the elbow",
+          "A ligament in the knee",
+          "A muscle in the thigh"
+        ],
+        "why": "It's the body's strongest tendon; in myth, Achilles' heel was his one weak spot."
+      },
+      {
+        "level": "P",
+        "q": "What is the \"funny bone\"?",
+        "a": "The ulnar nerve at the elbow",
+        "wrong": [
+          "A small bone in the ear",
+          "The bottom of the spine",
+          "A bone in the wrist"
+        ],
+        "why": "Knocking the nerve against the bone causes the tingling."
+      },
+      {
+        "level": "P",
+        "q": "What is an adrenaline auto-injector used for?",
+        "a": "Treating a severe allergic reaction",
+        "wrong": [
+          "Treating an asthma attack",
+          "Restarting the heart",
+          "Lowering blood sugar"
+        ],
+        "why": "It's used for anaphylaxis; always call 999 after using one."
+      },
+      {
+        "level": "P",
+        "q": "What is the epidermis?",
+        "a": "The outer layer of the skin",
+        "wrong": [
+          "The lining of the stomach",
+          "The coloured part of the eye",
+          "A muscle in the back"
+        ],
+        "why": "Below it sits the dermis, with sweat glands and hair follicles."
+      },
+      {
+        "level": "P",
+        "q": "What does a cardiologist specialise in?",
+        "a": "The heart",
+        "wrong": [
+          "The skin",
+          "The brain",
+          "Bones"
+        ],
+        "why": "Dermatologists treat skin and neurologists the brain and nerves."
       }
     ],
     "gov": [
@@ -2519,14 +3839,14 @@
       },
       {
         "level": "P",
-        "q": "Who lives at 11 Downing Street?",
+        "q": "Whose official residence is 11 Downing Street?",
         "a": "The Chancellor of the Exchequer",
         "wrong": [
           "The Prime Minister",
           "The Home Secretary",
           "The Speaker"
         ],
-        "why": "Number 10 is the PM's; the Chancellor runs the Treasury and delivers the Budget."
+        "why": "Number 10 is the PM's, but the flats are often swapped: several PMs, including Keir Starmer, have lived above No 11 because it's bigger."
       },
       {
         "level": "P",
@@ -2824,6 +4144,226 @@
           "Writes the Budget"
         ],
         "why": "Cross-party groups of MPs question ministers and officials and publish reports."
+      },
+      {
+        "level": "G",
+        "q": "What is a constituency?",
+        "a": "The area that an MP represents",
+        "wrong": [
+          "A group of MPs from one party",
+          "A council's budget",
+          "A type of election"
+        ],
+        "why": "There are 650, one for each seat in the House of Commons."
+      },
+      {
+        "level": "G",
+        "q": "What is a by-election?",
+        "a": "An election to fill a single seat between general elections",
+        "wrong": [
+          "A local council election",
+          "A vote inside a political party",
+          "An election for the House of Lords"
+        ],
+        "why": "It happens when an MP dies, resigns or is removed."
+      },
+      {
+        "level": "G",
+        "q": "What is devolution?",
+        "a": "Passing powers from Westminster to Scotland, Wales and NI",
+        "wrong": [
+          "Leaving the European Union",
+          "Giving the monarch more power",
+          "Abolishing local councils"
+        ],
+        "why": "Scotland, Wales and Northern Ireland got devolved governments from 1999."
+      },
+      {
+        "level": "G",
+        "q": "What is a referendum?",
+        "a": "A public vote on a single question",
+        "wrong": [
+          "A vote of MPs on a new law",
+          "A local council election",
+          "A survey of public opinion"
+        ],
+        "why": "Recent UK examples include Scottish independence in 2014 and EU membership in 2016."
+      },
+      {
+        "level": "G",
+        "q": "What is the Cabinet?",
+        "a": "The PM and the senior ministers who lead government",
+        "wrong": [
+          "The MPs who oppose the government",
+          "The judges of the Supreme Court",
+          "The King's private advisers"
+        ],
+        "why": "It meets weekly, usually in 10 Downing Street."
+      },
+      {
+        "level": "G",
+        "q": "What is a coalition government?",
+        "a": "Two or more parties governing together",
+        "wrong": [
+          "A government with a huge majority",
+          "A government of independent MPs",
+          "A temporary government in wartime"
+        ],
+        "why": "The Conservatives and Liberal Democrats governed in coalition from 2010 to 2015."
+      },
+      {
+        "level": "G",
+        "q": "What is a manifesto?",
+        "a": "A party's promises before an election",
+        "wrong": [
+          "A new law passed by Parliament",
+          "The government's annual Budget",
+          "A list of MPs' expenses"
+        ],
+        "why": "It sets out what the party would do in government."
+      },
+      {
+        "level": "A",
+        "q": "What is parliamentary sovereignty?",
+        "a": "Parliament can make or unmake any law",
+        "wrong": [
+          "The monarch can overrule Parliament",
+          "Courts can strike down any Act",
+          "Each MP rules their own constituency"
+        ],
+        "why": "A key idea of the UK constitution: no Parliament can bind a future one."
+      },
+      {
+        "level": "A",
+        "q": "What is judicial review?",
+        "a": "Courts checking that public bodies acted lawfully",
+        "wrong": [
+          "Judges reviewing each other's sentences",
+          "An appeal against a jury's verdict",
+          "Parliament reviewing judges' pay"
+        ],
+        "why": "It tests whether a decision was lawful, not whether it was wise."
+      },
+      {
+        "level": "A",
+        "q": "What is the royal prerogative?",
+        "a": "Powers ministers use in the monarch's name",
+        "wrong": [
+          "The monarch's right to veto any law",
+          "The monarch's private income",
+          "The order of succession to the throne"
+        ],
+        "why": "It covers things like deploying the armed forces and making treaties."
+      },
+      {
+        "level": "A",
+        "q": "What is a whip in Parliament?",
+        "a": "An MP who keeps their party voting together",
+        "wrong": [
+          "The Speaker's call for order",
+          "A vote to remove the Prime Minister",
+          "A fast-tracked new law"
+        ],
+        "why": "\"Losing the whip\" means being suspended from your parliamentary party."
+      },
+      {
+        "level": "A",
+        "q": "What is the Salisbury Convention?",
+        "a": "The Lords not blocking manifesto bills",
+        "wrong": [
+          "The rule that the PM sits in the Commons",
+          "A limit on the length of debates",
+          "The ban on MPs holding second jobs"
+        ],
+        "why": "The Lords don't vote down government bills that carry out its election promises."
+      },
+      {
+        "level": "A",
+        "q": "What is precedent in law?",
+        "a": "Courts following decisions made in earlier cases",
+        "wrong": [
+          "A law passed by Parliament",
+          "A judge's private opinion",
+          "The first case a new judge hears"
+        ],
+        "why": "Higher courts' decisions bind lower ones; this builds up the common law."
+      },
+      {
+        "level": "P",
+        "q": "Who is Black Rod?",
+        "a": "The official who summons MPs to the Lords",
+        "wrong": [
+          "The Speaker's bodyguard",
+          "The head of the Supreme Court",
+          "The King's private secretary"
+        ],
+        "why": "At the State Opening, the Commons door is slammed in Black Rod's face to show its independence."
+      },
+      {
+        "level": "P",
+        "q": "What is the Woolsack?",
+        "a": "The Lord Speaker's seat in the House of Lords",
+        "wrong": [
+          "The Prime Minister's chair",
+          "A tax on wool exports",
+          "The Speaker's robe"
+        ],
+        "why": "It's stuffed with wool, a reminder of how important the wool trade once was."
+      },
+      {
+        "level": "P",
+        "q": "What is a magistrate?",
+        "a": "A volunteer who hears less serious criminal cases",
+        "wrong": [
+          "A judge in the Supreme Court",
+          "A barrister who prosecutes cases",
+          "A police officer who makes arrests"
+        ],
+        "why": "Magistrates don't need legal training; a legal adviser helps them."
+      },
+      {
+        "level": "P",
+        "q": "What is the Commonwealth?",
+        "a": "A voluntary association of countries",
+        "wrong": [
+          "A trade bloc run from London",
+          "A military alliance like NATO",
+          "The UK's four nations together"
+        ],
+        "why": "Most members were once part of the British Empire."
+      },
+      {
+        "level": "P",
+        "q": "What was Brexit?",
+        "a": "The UK leaving the European Union",
+        "wrong": [
+          "A trade deal between the UK and the US",
+          "The UK joining the euro",
+          "Scotland's referendum on independence"
+        ],
+        "why": "The UK voted to leave in 2016 and left on 31 January 2020."
+      },
+      {
+        "level": "P",
+        "q": "What is Big Ben?",
+        "a": "The great bell in the Elizabeth Tower",
+        "wrong": [
+          "The clock tower at Westminster",
+          "The clock face at Westminster",
+          "The tower of the House of Lords"
+        ],
+        "why": "The tower was renamed the Elizabeth Tower in 2012, though most people call it Big Ben."
+      },
+      {
+        "level": "P",
+        "q": "What is the Chiltern Hundreds?",
+        "a": "A post MPs take so they can resign",
+        "wrong": [
+          "A group of 100 senior peers",
+          "The oldest constituency in England",
+          "The King's estate in Buckinghamshire"
+        ],
+        "why": "MPs can't simply resign, so they're appointed to this nominal Crown office instead."
       }
     ],
     "art": [
@@ -3156,6 +4696,226 @@
           "Baroque"
         ],
         "why": "The name came from his painting Impression, Sunrise (1872)."
+      },
+      {
+        "level": "G",
+        "q": "What is a still life?",
+        "a": "A painting of arranged objects",
+        "wrong": [
+          "A painting of a landscape",
+          "A portrait of a seated person",
+          "A sculpture of an animal"
+        ],
+        "why": "Fruit, flowers and jugs are classic subjects."
+      },
+      {
+        "level": "G",
+        "q": "What does tempo mean in music?",
+        "a": "The speed of the music",
+        "wrong": [
+          "How loud the music is",
+          "The pitch of a note",
+          "The number of instruments"
+        ],
+        "why": "Allegro means fast and adagio means slow."
+      },
+      {
+        "level": "G",
+        "q": "What is perspective in art?",
+        "a": "Making a flat picture look three-dimensional",
+        "wrong": [
+          "Using only primary colours",
+          "Painting from memory",
+          "Shading with dots"
+        ],
+        "why": "Lines meet at a vanishing point, as Renaissance painters showed."
+      },
+      {
+        "level": "G",
+        "q": "What is a crescendo?",
+        "a": "Gradually getting louder",
+        "wrong": [
+          "Gradually getting slower",
+          "A sudden silence",
+          "A very high note"
+        ],
+        "why": "The opposite, gradually getting quieter, is a diminuendo."
+      },
+      {
+        "level": "G",
+        "q": "What is aerobic exercise?",
+        "a": "Exercise where the body uses oxygen to release energy",
+        "wrong": [
+          "Short bursts of all-out effort",
+          "Stretching to improve flexibility",
+          "Lifting heavy weights"
+        ],
+        "why": "Jogging is aerobic; sprinting is anaerobic and builds up lactic acid."
+      },
+      {
+        "level": "G",
+        "q": "What is an ostinato?",
+        "a": "A short musical pattern repeated over and over",
+        "wrong": [
+          "A sudden change of key",
+          "A solo for the violin",
+          "A very long held note"
+        ],
+        "why": "Ravel's Boléro is built on one."
+      },
+      {
+        "level": "G",
+        "q": "What is a mosaic?",
+        "a": "A picture made from small pieces of stone or glass",
+        "wrong": [
+          "A painting on wet plaster",
+          "A carving in wood",
+          "A print made from a metal plate"
+        ],
+        "why": "The Romans decorated floors with them; a painting on wet plaster is a fresco."
+      },
+      {
+        "level": "A",
+        "q": "What is chiaroscuro?",
+        "a": "Strong contrast between light and dark",
+        "wrong": [
+          "Painting in tiny dots",
+          "Using only shades of one colour",
+          "Painting outdoors"
+        ],
+        "why": "Caravaggio and Rembrandt used it for drama."
+      },
+      {
+        "level": "A",
+        "q": "What is Cubism?",
+        "a": "Showing objects from several viewpoints at once",
+        "wrong": [
+          "Painting with bright, wild colours",
+          "Art made of everyday objects",
+          "Painting dreams and the unconscious"
+        ],
+        "why": "Picasso and Braque developed it in the early 1900s."
+      },
+      {
+        "level": "A",
+        "q": "What is a cadence in music?",
+        "a": "The chords that end a musical phrase",
+        "wrong": [
+          "The speed of a piece",
+          "A solo passage for a singer",
+          "A repeated rhythm"
+        ],
+        "why": "A perfect cadence (V to I) sounds finished; an imperfect one sounds unfinished."
+      },
+      {
+        "level": "A",
+        "q": "What is VO2 max?",
+        "a": "The most oxygen your body can use during exercise",
+        "wrong": [
+          "Your highest heart rate",
+          "The fastest you can run",
+          "The heaviest weight you can lift"
+        ],
+        "why": "It's a key measure of aerobic fitness and rises with endurance training."
+      },
+      {
+        "level": "A",
+        "q": "What is a fugue?",
+        "a": "A piece where a theme is imitated in several voices",
+        "wrong": [
+          "A slow song for one singer",
+          "A dance in three time",
+          "An opera in one act"
+        ],
+        "why": "J. S. Bach was its great master."
+      },
+      {
+        "level": "A",
+        "q": "What is Surrealism?",
+        "a": "Art inspired by dreams and the unconscious",
+        "wrong": [
+          "Art that copies photographs exactly",
+          "Art made only of geometric shapes",
+          "Art about everyday working life"
+        ],
+        "why": "Salvador Dalí and René Magritte are its best-known painters."
+      },
+      {
+        "level": "P",
+        "q": "What are the Ashes?",
+        "a": "The Test cricket series between England and Australia",
+        "wrong": [
+          "A golf tournament in Scotland",
+          "A rugby trophy between England and France",
+          "A rowing race on the Thames"
+        ],
+        "why": "The tiny urn is said to hold the ashes of a burnt bail."
+      },
+      {
+        "level": "P",
+        "q": "What is a hat-trick?",
+        "a": "Three successes in a row, like three goals",
+        "wrong": [
+          "Scoring with the last kick of a game",
+          "Winning three trophies in one year",
+          "A trick shot in snooker"
+        ],
+        "why": "It comes from cricket, where a bowler taking three wickets in three balls once won a hat."
+      },
+      {
+        "level": "P",
+        "q": "What is the Turner Prize?",
+        "a": "An annual award for contemporary British art",
+        "wrong": [
+          "A prize for the best novel of the year",
+          "An award for classical musicians",
+          "A prize for landscape photography"
+        ],
+        "why": "It's named after the painter J. M. W. Turner."
+      },
+      {
+        "level": "P",
+        "q": "What is a Grand Slam in tennis?",
+        "a": "Winning all four major titles in one year",
+        "wrong": [
+          "Winning Wimbledon without dropping a set",
+          "Winning a match without losing a game",
+          "Winning singles and doubles together"
+        ],
+        "why": "The four majors are the Australian Open, French Open, Wimbledon and US Open."
+      },
+      {
+        "level": "P",
+        "q": "What is the haka?",
+        "a": "A Māori ceremonial dance",
+        "wrong": [
+          "A Japanese martial art",
+          "A Hawaiian surfing contest",
+          "A Samoan wedding song"
+        ],
+        "why": "New Zealand's All Blacks perform it before matches."
+      },
+      {
+        "level": "P",
+        "q": "What are the Proms?",
+        "a": "A summer season of classical concerts in London",
+        "wrong": [
+          "A school dance in America",
+          "A series of brass band contests",
+          "An outdoor opera festival in Italy"
+        ],
+        "why": "Run by the BBC, mostly at the Royal Albert Hall."
+      },
+      {
+        "level": "P",
+        "q": "What is the Tour de France?",
+        "a": "A multi-stage cycling race around France",
+        "wrong": [
+          "A motor race through Paris",
+          "A long-distance walking route",
+          "A sailing race along the French coast"
+        ],
+        "why": "The overall leader wears the yellow jersey."
       }
     ]
   }
